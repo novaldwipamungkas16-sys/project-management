@@ -1,0 +1,1 @@
+SVG dapat dimasukkan ke Word sebagai gambar. ERD subset Many2one dari14model ORM; verified_relations.json memuat seluruh relasi subset, gambar membatasi22relasi untuk keterbacaan. Sequence konseptual, bukan capture setiap pesan runtime. Source engine lokal data_service.js memakai IndexedDB dan localUnsyncedPaidOrderUuids.

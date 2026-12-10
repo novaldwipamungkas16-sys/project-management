@@ -1,0 +1,2481 @@
+{
+  "database": "kopma_paper19_v1_test",
+  "company": [
+    {
+      "id": 1,
+      "name": "KOPMA Padang Bulan - Simulasi Penelitian",
+      "currency_id": [
+        12,
+        "IDR"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": 2,
+      "name": "Administrator KOPMA Paper",
+      "login": "paper_admin",
+      "lang": "id_ID",
+      "tz": "Asia/Bangkok"
+    },
+    {
+      "id": 5,
+      "name": "Kasir Uji 1",
+      "login": "kasir1",
+      "lang": "id_ID",
+      "tz": "Asia/Jakarta"
+    },
+    {
+      "id": 6,
+      "name": "Kasir Uji 2",
+      "login": "kasir2",
+      "lang": "id_ID",
+      "tz": "Asia/Jakarta"
+    }
+  ],
+  "pos": [
+    {
+      "id": 1,
+      "name": "Kasir 1 - KOPMA Padang Bulan",
+      "picking_type_id": [
+        9,
+        "Gudang KOPMA Paper: PoS Orders"
+      ],
+      "payment_method_ids": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Kasir 2 - KOPMA Padang Bulan",
+      "picking_type_id": [
+        9,
+        "Gudang KOPMA Paper: PoS Orders"
+      ],
+      "payment_method_ids": [
+        2
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": 7,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000001",
+      "pos_reference": "261-1-000001",
+      "amount_total": 6000.0,
+      "state": "paid",
+      "picking_ids": [
+        7
+      ],
+      "session_id": [
+        6,
+        "Kasir 1 - KOPMA Padang Bulan/00004"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": 2,
+      "default_code": "KPM-001",
+      "name": "Air Mineral 600 ml",
+      "barcode": "KPMTEST0001",
+      "list_price": 3000.0,
+      "standard_price": 2000.0,
+      "qty_available": 30.0,
+      "is_storable": true
+    },
+    {
+      "id": 3,
+      "default_code": "KPM-002",
+      "name": "Teh Kemasan",
+      "barcode": "KPMTEST0002",
+      "list_price": 5000.0,
+      "standard_price": 3500.0,
+      "qty_available": 25.0,
+      "is_storable": true
+    },
+    {
+      "id": 4,
+      "default_code": "KPM-003",
+      "name": "Susu Kotak",
+      "barcode": "KPMTEST0003",
+      "list_price": 7000.0,
+      "standard_price": 5000.0,
+      "qty_available": 20.0,
+      "is_storable": true
+    },
+    {
+      "id": 5,
+      "default_code": "KPM-004",
+      "name": "Mi Instan",
+      "barcode": "KPMTEST0004",
+      "list_price": 3500.0,
+      "standard_price": 2500.0,
+      "qty_available": 40.0,
+      "is_storable": true
+    },
+    {
+      "id": 6,
+      "default_code": "KPM-005",
+      "name": "Biskuit",
+      "barcode": "KPMTEST0005",
+      "list_price": 6000.0,
+      "standard_price": 4000.0,
+      "qty_available": 19.0,
+      "is_storable": true
+    },
+    {
+      "id": 7,
+      "default_code": "KPM-006",
+      "name": "Roti Kemasan",
+      "barcode": "KPMTEST0006",
+      "list_price": 5000.0,
+      "standard_price": 3500.0,
+      "qty_available": 15.0,
+      "is_storable": true
+    },
+    {
+      "id": 8,
+      "default_code": "KPM-007",
+      "name": "Pulpen",
+      "barcode": "KPMTEST0007",
+      "list_price": 3000.0,
+      "standard_price": 1800.0,
+      "qty_available": 25.0,
+      "is_storable": true
+    },
+    {
+      "id": 9,
+      "default_code": "KPM-008",
+      "name": "Buku Tulis",
+      "barcode": "KPMTEST0008",
+      "list_price": 5000.0,
+      "standard_price": 3500.0,
+      "qty_available": 20.0,
+      "is_storable": true
+    },
+    {
+      "id": 10,
+      "default_code": "KPM-009",
+      "name": "Produk Uji Konflik - Stok 3",
+      "barcode": "KPMTEST0009",
+      "list_price": 10000.0,
+      "standard_price": 7000.0,
+      "qty_available": 3.0,
+      "is_storable": true
+    },
+    {
+      "id": 11,
+      "default_code": "KPM-010",
+      "name": "Produk Uji Sinkronisasi",
+      "barcode": "KPMTEST0010",
+      "list_price": 2000.0,
+      "standard_price": 1000.0,
+      "qty_available": 30.0,
+      "is_storable": true
+    }
+  ],
+  "modules": [
+    "account",
+    "stock",
+    "point_of_sale",
+    "project",
+    "mail",
+    "project_todo",
+    "stock_account",
+    "account_add_gln",
+    "account_edi_ubl_cii",
+    "account_payment",
+    "account_qr_code_sepa",
+    "analytic",
+    "api_doc",
+    "auth_passkey",
+    "auth_passkey_portal",
+    "auth_signup",
+    "auth_totp",
+    "auth_totp_mail",
+    "auth_totp_portal",
+    "barcodes",
+    "barcodes_gs1_nomenclature",
+    "base",
+    "base_iban",
+    "base_import",
+    "base_import_module",
+    "base_install_request",
+    "base_setup",
+    "base_vat",
+    "bus",
+    "digest",
+    "google_address_autocomplete",
+    "google_gmail",
+    "html_editor",
+    "iap",
+    "iap_mail",
+    "iot_base",
+    "l10n_id",
+    "l10n_id_efaktur_coretax",
+    "l10n_id_pos",
+    "mail_bot",
+    "microsoft_outlook",
+    "partner_autocomplete",
+    "payment",
+    "portal_rating",
+    "pos_online_payment",
+    "privacy_lookup",
+    "product",
+    "project_account",
+    "project_sms",
+    "project_stock",
+    "project_stock_account",
+    "rating",
+    "resource",
+    "resource_mail",
+    "rpc",
+    "sms",
+    "snailmail",
+    "snailmail_account",
+    "spreadsheet",
+    "spreadsheet_account",
+    "spreadsheet_dashboard",
+    "spreadsheet_dashboard_account",
+    "spreadsheet_dashboard_stock_account",
+    "stock_sms",
+    "uom",
+    "web",
+    "web_tour",
+    "web_unsplash",
+    "portal",
+    "onboarding",
+    "http_routing",
+    "phone_validation"
+  ],
+  "models": {
+    "res.users": {
+      "partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "api_key_ids": {
+        "type": "one2many",
+        "relation": "res.users.apikeys"
+      },
+      "action_id": {
+        "type": "many2one",
+        "relation": "ir.actions.actions"
+      },
+      "log_ids": {
+        "type": "one2many",
+        "relation": "res.users.log"
+      },
+      "device_ids": {
+        "type": "one2many",
+        "relation": "res.device"
+      },
+      "res_users_settings_ids": {
+        "type": "one2many",
+        "relation": "res.users.settings"
+      },
+      "res_users_settings_id": {
+        "type": "many2one",
+        "relation": "res.users.settings"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "company_ids": {
+        "type": "many2many",
+        "relation": "res.company"
+      },
+      "group_ids": {
+        "type": "many2many",
+        "relation": "res.groups"
+      },
+      "all_group_ids": {
+        "type": "many2many",
+        "relation": "res.groups"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "totp_trusted_device_ids": {
+        "type": "one2many",
+        "relation": "auth_totp.device"
+      },
+      "resource_ids": {
+        "type": "one2many",
+        "relation": "resource.resource"
+      },
+      "resource_calendar_id": {
+        "type": "many2one",
+        "relation": "resource.calendar"
+      },
+      "auth_passkey_key_ids": {
+        "type": "one2many",
+        "relation": "auth.passkey.key"
+      },
+      "role_ids": {
+        "type": "many2many",
+        "relation": "res.role"
+      },
+      "presence_ids": {
+        "type": "one2many",
+        "relation": "mail.presence"
+      },
+      "outgoing_mail_server_id": {
+        "type": "many2one",
+        "relation": "ir.mail_server"
+      },
+      "favorite_project_ids": {
+        "type": "many2many",
+        "relation": "project.project"
+      },
+      "message_follower_ids": {
+        "type": "one2many",
+        "relation": "mail.followers"
+      },
+      "message_partner_ids": {
+        "type": "many2many",
+        "relation": "res.partner"
+      },
+      "message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "rating_ids": {
+        "type": "one2many",
+        "relation": "rating.rating"
+      },
+      "website_message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "activity_ids": {
+        "type": "one2many",
+        "relation": "mail.activity"
+      },
+      "activity_user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "activity_type_id": {
+        "type": "many2one",
+        "relation": "mail.activity.type"
+      },
+      "properties_base_definition_id": {
+        "type": "many2one",
+        "relation": "properties.base.definition"
+      },
+      "parent_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "child_ids": {
+        "type": "one2many",
+        "relation": "res.partner"
+      },
+      "user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "same_vat_partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "same_company_registry_partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "bank_ids": {
+        "type": "one2many",
+        "relation": "res.partner.bank"
+      },
+      "category_id": {
+        "type": "many2many",
+        "relation": "res.partner.category"
+      },
+      "state_id": {
+        "type": "many2one",
+        "relation": "res.country.state"
+      },
+      "country_id": {
+        "type": "many2one",
+        "relation": "res.country"
+      },
+      "industry_id": {
+        "type": "many2one",
+        "relation": "res.partner.industry"
+      },
+      "user_ids": {
+        "type": "one2many",
+        "relation": "res.users"
+      },
+      "main_user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "commercial_partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "self": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "channel_ids": {
+        "type": "many2many",
+        "relation": "discuss.channel"
+      },
+      "channel_member_ids": {
+        "type": "one2many",
+        "relation": "discuss.channel.member"
+      },
+      "rtc_session_ids": {
+        "type": "one2many",
+        "relation": "discuss.channel.rtc.session"
+      },
+      "property_product_pricelist": {
+        "type": "many2one",
+        "relation": "product.pricelist"
+      },
+      "specific_property_product_pricelist": {
+        "type": "many2one",
+        "relation": "product.pricelist"
+      },
+      "payment_token_ids": {
+        "type": "one2many",
+        "relation": "payment.token"
+      },
+      "duplicate_bank_partner_ids": {
+        "type": "many2many",
+        "relation": "res.partner"
+      },
+      "currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "property_account_payable_id": {
+        "type": "many2one",
+        "relation": "account.account"
+      },
+      "property_account_receivable_id": {
+        "type": "many2one",
+        "relation": "account.account"
+      },
+      "property_account_position_id": {
+        "type": "many2one",
+        "relation": "account.fiscal.position"
+      },
+      "property_payment_term_id": {
+        "type": "many2one",
+        "relation": "account.payment.term"
+      },
+      "property_supplier_payment_term_id": {
+        "type": "many2one",
+        "relation": "account.payment.term"
+      },
+      "ref_company_ids": {
+        "type": "one2many",
+        "relation": "res.company"
+      },
+      "invoice_ids": {
+        "type": "one2many",
+        "relation": "account.move"
+      },
+      "contract_ids": {
+        "type": "one2many",
+        "relation": "account.analytic.account"
+      },
+      "invoice_template_pdf_report_id": {
+        "type": "many2one",
+        "relation": "ir.actions.report"
+      },
+      "available_invoice_template_pdf_report_ids": {
+        "type": "one2many",
+        "relation": "ir.actions.report"
+      },
+      "property_outbound_payment_method_line_id": {
+        "type": "many2one",
+        "relation": "account.payment.method.line"
+      },
+      "property_inbound_payment_method_line_id": {
+        "type": "many2one",
+        "relation": "account.payment.method.line"
+      },
+      "project_ids": {
+        "type": "one2many",
+        "relation": "project.project"
+      },
+      "task_ids": {
+        "type": "one2many",
+        "relation": "project.task"
+      },
+      "property_stock_customer": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "property_stock_supplier": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "pos_order_ids": {
+        "type": "one2many",
+        "relation": "pos.order"
+      },
+      "fiscal_position_id": {
+        "type": "many2one",
+        "relation": "account.fiscal.position"
+      }
+    },
+    "res.partner": {
+      "message_follower_ids": {
+        "type": "one2many",
+        "relation": "mail.followers"
+      },
+      "message_partner_ids": {
+        "type": "many2many",
+        "relation": "res.partner"
+      },
+      "message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "rating_ids": {
+        "type": "one2many",
+        "relation": "rating.rating"
+      },
+      "website_message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "activity_ids": {
+        "type": "one2many",
+        "relation": "mail.activity"
+      },
+      "activity_user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "activity_type_id": {
+        "type": "many2one",
+        "relation": "mail.activity.type"
+      },
+      "properties_base_definition_id": {
+        "type": "many2one",
+        "relation": "properties.base.definition"
+      },
+      "parent_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "child_ids": {
+        "type": "one2many",
+        "relation": "res.partner"
+      },
+      "user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "same_vat_partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "same_company_registry_partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "bank_ids": {
+        "type": "one2many",
+        "relation": "res.partner.bank"
+      },
+      "category_id": {
+        "type": "many2many",
+        "relation": "res.partner.category"
+      },
+      "state_id": {
+        "type": "many2one",
+        "relation": "res.country.state"
+      },
+      "country_id": {
+        "type": "many2one",
+        "relation": "res.country"
+      },
+      "industry_id": {
+        "type": "many2one",
+        "relation": "res.partner.industry"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "user_ids": {
+        "type": "one2many",
+        "relation": "res.users"
+      },
+      "main_user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "commercial_partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "self": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "channel_ids": {
+        "type": "many2many",
+        "relation": "discuss.channel"
+      },
+      "channel_member_ids": {
+        "type": "one2many",
+        "relation": "discuss.channel.member"
+      },
+      "rtc_session_ids": {
+        "type": "one2many",
+        "relation": "discuss.channel.rtc.session"
+      },
+      "property_product_pricelist": {
+        "type": "many2one",
+        "relation": "product.pricelist"
+      },
+      "specific_property_product_pricelist": {
+        "type": "many2one",
+        "relation": "product.pricelist"
+      },
+      "payment_token_ids": {
+        "type": "one2many",
+        "relation": "payment.token"
+      },
+      "duplicate_bank_partner_ids": {
+        "type": "many2many",
+        "relation": "res.partner"
+      },
+      "currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "property_account_payable_id": {
+        "type": "many2one",
+        "relation": "account.account"
+      },
+      "property_account_receivable_id": {
+        "type": "many2one",
+        "relation": "account.account"
+      },
+      "property_account_position_id": {
+        "type": "many2one",
+        "relation": "account.fiscal.position"
+      },
+      "property_payment_term_id": {
+        "type": "many2one",
+        "relation": "account.payment.term"
+      },
+      "property_supplier_payment_term_id": {
+        "type": "many2one",
+        "relation": "account.payment.term"
+      },
+      "ref_company_ids": {
+        "type": "one2many",
+        "relation": "res.company"
+      },
+      "invoice_ids": {
+        "type": "one2many",
+        "relation": "account.move"
+      },
+      "contract_ids": {
+        "type": "one2many",
+        "relation": "account.analytic.account"
+      },
+      "invoice_template_pdf_report_id": {
+        "type": "many2one",
+        "relation": "ir.actions.report"
+      },
+      "available_invoice_template_pdf_report_ids": {
+        "type": "one2many",
+        "relation": "ir.actions.report"
+      },
+      "property_outbound_payment_method_line_id": {
+        "type": "many2one",
+        "relation": "account.payment.method.line"
+      },
+      "property_inbound_payment_method_line_id": {
+        "type": "many2one",
+        "relation": "account.payment.method.line"
+      },
+      "project_ids": {
+        "type": "one2many",
+        "relation": "project.project"
+      },
+      "task_ids": {
+        "type": "one2many",
+        "relation": "project.task"
+      },
+      "property_stock_customer": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "property_stock_supplier": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "pos_order_ids": {
+        "type": "one2many",
+        "relation": "pos.order"
+      },
+      "fiscal_position_id": {
+        "type": "many2one",
+        "relation": "account.fiscal.position"
+      }
+    },
+    "product.template": {
+      "activity_ids": {
+        "type": "one2many",
+        "relation": "mail.activity"
+      },
+      "activity_user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "activity_type_id": {
+        "type": "many2one",
+        "relation": "mail.activity.type"
+      },
+      "message_follower_ids": {
+        "type": "one2many",
+        "relation": "mail.followers"
+      },
+      "message_partner_ids": {
+        "type": "many2many",
+        "relation": "res.partner"
+      },
+      "message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "rating_ids": {
+        "type": "one2many",
+        "relation": "rating.rating"
+      },
+      "website_message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "combo_ids": {
+        "type": "many2many",
+        "relation": "product.combo"
+      },
+      "categ_id": {
+        "type": "many2one",
+        "relation": "product.category"
+      },
+      "currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "cost_currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "uom_id": {
+        "type": "many2one",
+        "relation": "uom.uom"
+      },
+      "uom_ids": {
+        "type": "many2many",
+        "relation": "uom.uom"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "seller_ids": {
+        "type": "one2many",
+        "relation": "product.supplierinfo"
+      },
+      "variant_seller_ids": {
+        "type": "one2many",
+        "relation": "product.supplierinfo"
+      },
+      "attribute_line_ids": {
+        "type": "one2many",
+        "relation": "product.template.attribute.line"
+      },
+      "valid_product_template_attribute_line_ids": {
+        "type": "many2many",
+        "relation": "product.template.attribute.line"
+      },
+      "product_variant_ids": {
+        "type": "one2many",
+        "relation": "product.product"
+      },
+      "product_variant_id": {
+        "type": "many2one",
+        "relation": "product.product"
+      },
+      "pricelist_rule_ids": {
+        "type": "one2many",
+        "relation": "product.pricelist.item"
+      },
+      "product_document_ids": {
+        "type": "one2many",
+        "relation": "product.document"
+      },
+      "product_tag_ids": {
+        "type": "many2many",
+        "relation": "product.tag"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "taxes_id": {
+        "type": "many2many",
+        "relation": "account.tax"
+      },
+      "supplier_taxes_id": {
+        "type": "many2many",
+        "relation": "account.tax"
+      },
+      "property_account_income_id": {
+        "type": "many2one",
+        "relation": "account.account"
+      },
+      "property_account_expense_id": {
+        "type": "many2one",
+        "relation": "account.account"
+      },
+      "account_tag_ids": {
+        "type": "many2many",
+        "relation": "account.account.tag"
+      },
+      "responsible_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "property_stock_production": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "property_stock_inventory": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "lot_sequence_id": {
+        "type": "many2one",
+        "relation": "ir.sequence"
+      },
+      "location_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "warehouse_id": {
+        "type": "many2one",
+        "relation": "stock.warehouse"
+      },
+      "route_ids": {
+        "type": "many2many",
+        "relation": "stock.route"
+      },
+      "route_from_categ_ids": {
+        "type": "many2many",
+        "relation": "stock.route"
+      },
+      "property_price_difference_account_id": {
+        "type": "many2one",
+        "relation": "account.account"
+      },
+      "pos_categ_ids": {
+        "type": "many2many",
+        "relation": "pos.category"
+      },
+      "pos_optional_product_ids": {
+        "type": "many2many",
+        "relation": "product.template"
+      },
+      "l10n_id_product_code": {
+        "type": "many2one",
+        "relation": "l10n_id_efaktur_coretax.product.code"
+      }
+    },
+    "product.product": {
+      "activity_ids": {
+        "type": "one2many",
+        "relation": "mail.activity"
+      },
+      "activity_user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "activity_type_id": {
+        "type": "many2one",
+        "relation": "mail.activity.type"
+      },
+      "message_follower_ids": {
+        "type": "one2many",
+        "relation": "mail.followers"
+      },
+      "message_partner_ids": {
+        "type": "many2many",
+        "relation": "res.partner"
+      },
+      "message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "rating_ids": {
+        "type": "one2many",
+        "relation": "rating.rating"
+      },
+      "website_message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "product_tmpl_id": {
+        "type": "many2one",
+        "relation": "product.template"
+      },
+      "product_uom_ids": {
+        "type": "one2many",
+        "relation": "product.uom"
+      },
+      "product_template_attribute_value_ids": {
+        "type": "many2many",
+        "relation": "product.template.attribute.value"
+      },
+      "product_template_variant_value_ids": {
+        "type": "many2many",
+        "relation": "product.template.attribute.value"
+      },
+      "pricelist_rule_ids": {
+        "type": "one2many",
+        "relation": "product.pricelist.item"
+      },
+      "product_document_ids": {
+        "type": "one2many",
+        "relation": "product.document"
+      },
+      "additional_product_tag_ids": {
+        "type": "many2many",
+        "relation": "product.tag"
+      },
+      "all_product_tag_ids": {
+        "type": "many2many",
+        "relation": "product.tag"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "stock_quant_ids": {
+        "type": "one2many",
+        "relation": "stock.quant"
+      },
+      "stock_move_ids": {
+        "type": "one2many",
+        "relation": "stock.move"
+      },
+      "orderpoint_ids": {
+        "type": "one2many",
+        "relation": "stock.warehouse.orderpoint"
+      },
+      "putaway_rule_ids": {
+        "type": "one2many",
+        "relation": "stock.putaway.rule"
+      },
+      "storage_category_capacity_ids": {
+        "type": "one2many",
+        "relation": "stock.storage.category.capacity"
+      },
+      "company_currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "combo_ids": {
+        "type": "many2many",
+        "relation": "product.combo"
+      },
+      "categ_id": {
+        "type": "many2one",
+        "relation": "product.category"
+      },
+      "currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "cost_currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "uom_id": {
+        "type": "many2one",
+        "relation": "uom.uom"
+      },
+      "uom_ids": {
+        "type": "many2many",
+        "relation": "uom.uom"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "seller_ids": {
+        "type": "one2many",
+        "relation": "product.supplierinfo"
+      },
+      "variant_seller_ids": {
+        "type": "one2many",
+        "relation": "product.supplierinfo"
+      },
+      "attribute_line_ids": {
+        "type": "one2many",
+        "relation": "product.template.attribute.line"
+      },
+      "valid_product_template_attribute_line_ids": {
+        "type": "many2many",
+        "relation": "product.template.attribute.line"
+      },
+      "product_variant_ids": {
+        "type": "one2many",
+        "relation": "product.product"
+      },
+      "product_variant_id": {
+        "type": "many2one",
+        "relation": "product.product"
+      },
+      "product_tag_ids": {
+        "type": "many2many",
+        "relation": "product.tag"
+      },
+      "taxes_id": {
+        "type": "many2many",
+        "relation": "account.tax"
+      },
+      "supplier_taxes_id": {
+        "type": "many2many",
+        "relation": "account.tax"
+      },
+      "property_account_income_id": {
+        "type": "many2one",
+        "relation": "account.account"
+      },
+      "property_account_expense_id": {
+        "type": "many2one",
+        "relation": "account.account"
+      },
+      "account_tag_ids": {
+        "type": "many2many",
+        "relation": "account.account.tag"
+      },
+      "responsible_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "property_stock_production": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "property_stock_inventory": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "lot_sequence_id": {
+        "type": "many2one",
+        "relation": "ir.sequence"
+      },
+      "location_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "warehouse_id": {
+        "type": "many2one",
+        "relation": "stock.warehouse"
+      },
+      "route_ids": {
+        "type": "many2many",
+        "relation": "stock.route"
+      },
+      "route_from_categ_ids": {
+        "type": "many2many",
+        "relation": "stock.route"
+      },
+      "property_price_difference_account_id": {
+        "type": "many2one",
+        "relation": "account.account"
+      },
+      "pos_categ_ids": {
+        "type": "many2many",
+        "relation": "pos.category"
+      },
+      "pos_optional_product_ids": {
+        "type": "many2many",
+        "relation": "product.template"
+      },
+      "l10n_id_product_code": {
+        "type": "many2one",
+        "relation": "l10n_id_efaktur_coretax.product.code"
+      }
+    },
+    "pos.config": {
+      "printer_ids": {
+        "type": "many2many",
+        "relation": "pos.printer"
+      },
+      "picking_type_id": {
+        "type": "many2one",
+        "relation": "stock.picking.type"
+      },
+      "journal_id": {
+        "type": "many2one",
+        "relation": "account.journal"
+      },
+      "invoice_journal_id": {
+        "type": "many2one",
+        "relation": "account.journal"
+      },
+      "currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "order_seq_id": {
+        "type": "many2one",
+        "relation": "ir.sequence"
+      },
+      "order_backend_seq_id": {
+        "type": "many2one",
+        "relation": "ir.sequence"
+      },
+      "order_line_seq_id": {
+        "type": "many2one",
+        "relation": "ir.sequence"
+      },
+      "device_seq_id": {
+        "type": "many2one",
+        "relation": "ir.sequence"
+      },
+      "iface_available_categ_ids": {
+        "type": "many2many",
+        "relation": "pos.category"
+      },
+      "session_ids": {
+        "type": "one2many",
+        "relation": "pos.session"
+      },
+      "current_session_id": {
+        "type": "many2one",
+        "relation": "pos.session"
+      },
+      "pricelist_id": {
+        "type": "many2one",
+        "relation": "product.pricelist"
+      },
+      "available_pricelist_ids": {
+        "type": "many2many",
+        "relation": "product.pricelist"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "group_pos_manager_id": {
+        "type": "many2one",
+        "relation": "res.groups"
+      },
+      "group_pos_user_id": {
+        "type": "many2one",
+        "relation": "res.groups"
+      },
+      "tip_product_id": {
+        "type": "many2one",
+        "relation": "product.product"
+      },
+      "fiscal_position_ids": {
+        "type": "many2many",
+        "relation": "account.fiscal.position"
+      },
+      "default_fiscal_position_id": {
+        "type": "many2one",
+        "relation": "account.fiscal.position"
+      },
+      "default_bill_ids": {
+        "type": "many2many",
+        "relation": "pos.bill"
+      },
+      "default_preset_id": {
+        "type": "many2one",
+        "relation": "pos.preset"
+      },
+      "available_preset_ids": {
+        "type": "many2many",
+        "relation": "pos.preset"
+      },
+      "payment_method_ids": {
+        "type": "many2many",
+        "relation": "pos.payment.method"
+      },
+      "current_user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "rounding_method": {
+        "type": "many2one",
+        "relation": "account.cash.rounding"
+      },
+      "warehouse_id": {
+        "type": "many2one",
+        "relation": "stock.warehouse"
+      },
+      "route_id": {
+        "type": "many2one",
+        "relation": "stock.route"
+      },
+      "trusted_config_ids": {
+        "type": "many2many",
+        "relation": "pos.config"
+      },
+      "note_ids": {
+        "type": "many2many",
+        "relation": "pos.note"
+      },
+      "fallback_nomenclature_id": {
+        "type": "many2one",
+        "relation": "barcode.nomenclature"
+      },
+      "fast_payment_method_ids": {
+        "type": "many2many",
+        "relation": "pos.payment.method"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      }
+    },
+    "pos.session": {
+      "activity_ids": {
+        "type": "one2many",
+        "relation": "mail.activity"
+      },
+      "activity_user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "activity_type_id": {
+        "type": "many2one",
+        "relation": "mail.activity.type"
+      },
+      "message_follower_ids": {
+        "type": "one2many",
+        "relation": "mail.followers"
+      },
+      "message_partner_ids": {
+        "type": "many2many",
+        "relation": "res.partner"
+      },
+      "message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "rating_ids": {
+        "type": "one2many",
+        "relation": "rating.rating"
+      },
+      "website_message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "config_id": {
+        "type": "many2one",
+        "relation": "pos.config"
+      },
+      "user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "cash_journal_id": {
+        "type": "many2one",
+        "relation": "account.journal"
+      },
+      "order_ids": {
+        "type": "one2many",
+        "relation": "pos.order"
+      },
+      "statement_line_ids": {
+        "type": "one2many",
+        "relation": "account.bank.statement.line"
+      },
+      "picking_ids": {
+        "type": "one2many",
+        "relation": "stock.picking"
+      },
+      "move_id": {
+        "type": "many2one",
+        "relation": "account.move"
+      },
+      "payment_method_ids": {
+        "type": "many2many",
+        "relation": "pos.payment.method"
+      },
+      "bank_payment_ids": {
+        "type": "one2many",
+        "relation": "account.payment"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      }
+    },
+    "pos.order": {
+      "message_follower_ids": {
+        "type": "one2many",
+        "relation": "mail.followers"
+      },
+      "message_partner_ids": {
+        "type": "many2many",
+        "relation": "res.partner"
+      },
+      "message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "rating_ids": {
+        "type": "one2many",
+        "relation": "rating.rating"
+      },
+      "website_message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "lines": {
+        "type": "one2many",
+        "relation": "pos.order.line"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "pricelist_id": {
+        "type": "many2one",
+        "relation": "product.pricelist"
+      },
+      "partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "session_id": {
+        "type": "many2one",
+        "relation": "pos.session"
+      },
+      "config_id": {
+        "type": "many2one",
+        "relation": "pos.config"
+      },
+      "currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "account_move": {
+        "type": "many2one",
+        "relation": "account.move"
+      },
+      "picking_ids": {
+        "type": "one2many",
+        "relation": "stock.picking"
+      },
+      "picking_type_id": {
+        "type": "many2one",
+        "relation": "stock.picking.type"
+      },
+      "stock_reference_ids": {
+        "type": "many2many",
+        "relation": "stock.reference"
+      },
+      "preset_id": {
+        "type": "many2one",
+        "relation": "pos.preset"
+      },
+      "sale_journal": {
+        "type": "many2one",
+        "relation": "account.journal"
+      },
+      "fiscal_position_id": {
+        "type": "many2one",
+        "relation": "account.fiscal.position"
+      },
+      "payment_ids": {
+        "type": "one2many",
+        "relation": "pos.payment"
+      },
+      "session_move_id": {
+        "type": "many2one",
+        "relation": "account.move"
+      },
+      "refunded_order_id": {
+        "type": "many2one",
+        "relation": "pos.order"
+      },
+      "available_payment_method_ids": {
+        "type": "many2many",
+        "relation": "pos.payment.method"
+      },
+      "reversed_move_ids": {
+        "type": "one2many",
+        "relation": "account.move"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "l10n_id_qris_transaction_ids": {
+        "type": "many2many",
+        "relation": "l10n_id.qris.transaction"
+      },
+      "online_payment_method_id": {
+        "type": "many2one",
+        "relation": "pos.payment.method"
+      }
+    },
+    "pos.order.line": {
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "product_id": {
+        "type": "many2one",
+        "relation": "product.product"
+      },
+      "attribute_value_ids": {
+        "type": "many2many",
+        "relation": "product.template.attribute.value"
+      },
+      "custom_attribute_value_ids": {
+        "type": "one2many",
+        "relation": "product.attribute.custom.value"
+      },
+      "order_id": {
+        "type": "many2one",
+        "relation": "pos.order"
+      },
+      "tax_ids": {
+        "type": "many2many",
+        "relation": "account.tax"
+      },
+      "tax_ids_after_fiscal_position": {
+        "type": "many2many",
+        "relation": "account.tax"
+      },
+      "pack_lot_ids": {
+        "type": "one2many",
+        "relation": "pos.pack.operation.lot"
+      },
+      "product_uom_id": {
+        "type": "many2one",
+        "relation": "uom.uom"
+      },
+      "currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "refund_orderline_ids": {
+        "type": "one2many",
+        "relation": "pos.order.line"
+      },
+      "refunded_orderline_id": {
+        "type": "many2one",
+        "relation": "pos.order.line"
+      },
+      "combo_parent_id": {
+        "type": "many2one",
+        "relation": "pos.order.line"
+      },
+      "combo_line_ids": {
+        "type": "one2many",
+        "relation": "pos.order.line"
+      },
+      "combo_item_id": {
+        "type": "many2one",
+        "relation": "product.combo.item"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      }
+    },
+    "pos.payment": {
+      "pos_order_id": {
+        "type": "many2one",
+        "relation": "pos.order"
+      },
+      "payment_method_id": {
+        "type": "many2one",
+        "relation": "pos.payment.method"
+      },
+      "currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "session_id": {
+        "type": "many2one",
+        "relation": "pos.session"
+      },
+      "user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "account_move_id": {
+        "type": "many2one",
+        "relation": "account.move"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "online_account_payment_id": {
+        "type": "many2one",
+        "relation": "account.payment"
+      }
+    },
+    "stock.quant": {
+      "product_id": {
+        "type": "many2one",
+        "relation": "product.product"
+      },
+      "product_tmpl_id": {
+        "type": "many2one",
+        "relation": "product.template"
+      },
+      "product_uom_id": {
+        "type": "many2one",
+        "relation": "uom.uom"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "location_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "warehouse_id": {
+        "type": "many2one",
+        "relation": "stock.warehouse"
+      },
+      "storage_category_id": {
+        "type": "many2one",
+        "relation": "stock.storage.category"
+      },
+      "lot_id": {
+        "type": "many2one",
+        "relation": "stock.lot"
+      },
+      "package_id": {
+        "type": "many2one",
+        "relation": "stock.package"
+      },
+      "owner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "product_categ_id": {
+        "type": "many2one",
+        "relation": "product.category"
+      },
+      "user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      }
+    },
+    "stock.move": {
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "product_id": {
+        "type": "many2one",
+        "relation": "product.product"
+      },
+      "product_category_id": {
+        "type": "many2one",
+        "relation": "product.category"
+      },
+      "never_product_template_attribute_value_ids": {
+        "type": "many2many",
+        "relation": "product.template.attribute.value"
+      },
+      "allowed_uom_ids": {
+        "type": "many2many",
+        "relation": "uom.uom"
+      },
+      "product_uom": {
+        "type": "many2one",
+        "relation": "uom.uom"
+      },
+      "product_tmpl_id": {
+        "type": "many2one",
+        "relation": "product.template"
+      },
+      "location_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "location_dest_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "location_final_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "move_dest_ids": {
+        "type": "many2many",
+        "relation": "stock.move"
+      },
+      "move_orig_ids": {
+        "type": "many2many",
+        "relation": "stock.move"
+      },
+      "picking_id": {
+        "type": "many2one",
+        "relation": "stock.picking"
+      },
+      "scrap_id": {
+        "type": "many2one",
+        "relation": "stock.scrap"
+      },
+      "reference_ids": {
+        "type": "many2many",
+        "relation": "stock.reference"
+      },
+      "rule_id": {
+        "type": "many2one",
+        "relation": "stock.rule"
+      },
+      "picking_type_id": {
+        "type": "many2one",
+        "relation": "stock.picking.type"
+      },
+      "move_line_ids": {
+        "type": "one2many",
+        "relation": "stock.move.line"
+      },
+      "package_ids": {
+        "type": "one2many",
+        "relation": "stock.package"
+      },
+      "origin_returned_move_id": {
+        "type": "many2one",
+        "relation": "stock.move"
+      },
+      "returned_move_ids": {
+        "type": "one2many",
+        "relation": "stock.move"
+      },
+      "restrict_partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "route_ids": {
+        "type": "many2many",
+        "relation": "stock.route"
+      },
+      "warehouse_id": {
+        "type": "many2one",
+        "relation": "stock.warehouse"
+      },
+      "orderpoint_id": {
+        "type": "many2one",
+        "relation": "stock.warehouse.orderpoint"
+      },
+      "lot_ids": {
+        "type": "many2many",
+        "relation": "stock.lot"
+      },
+      "packaging_uom_id": {
+        "type": "many2one",
+        "relation": "uom.uom"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "company_currency_id": {
+        "type": "many2one",
+        "relation": "res.currency"
+      },
+      "analytic_account_line_ids": {
+        "type": "many2many",
+        "relation": "account.analytic.line"
+      },
+      "account_move_id": {
+        "type": "many2one",
+        "relation": "account.move"
+      }
+    },
+    "stock.move.line": {
+      "picking_id": {
+        "type": "many2one",
+        "relation": "stock.picking"
+      },
+      "move_id": {
+        "type": "many2one",
+        "relation": "stock.move"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "product_id": {
+        "type": "many2one",
+        "relation": "product.product"
+      },
+      "allowed_uom_ids": {
+        "type": "many2many",
+        "relation": "uom.uom"
+      },
+      "product_uom_id": {
+        "type": "many2one",
+        "relation": "uom.uom"
+      },
+      "package_id": {
+        "type": "many2one",
+        "relation": "stock.package"
+      },
+      "lot_id": {
+        "type": "many2one",
+        "relation": "stock.lot"
+      },
+      "result_package_id": {
+        "type": "many2one",
+        "relation": "stock.package"
+      },
+      "package_history_id": {
+        "type": "many2one",
+        "relation": "stock.package.history"
+      },
+      "owner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "location_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "location_dest_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "picking_partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "move_partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "picking_type_id": {
+        "type": "many2one",
+        "relation": "stock.picking.type"
+      },
+      "scrap_id": {
+        "type": "many2one",
+        "relation": "stock.scrap"
+      },
+      "consume_line_ids": {
+        "type": "many2many",
+        "relation": "stock.move.line"
+      },
+      "produce_line_ids": {
+        "type": "many2many",
+        "relation": "stock.move.line"
+      },
+      "quant_id": {
+        "type": "many2one",
+        "relation": "stock.quant"
+      },
+      "picking_location_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "picking_location_dest_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      }
+    },
+    "stock.picking": {
+      "activity_ids": {
+        "type": "one2many",
+        "relation": "mail.activity"
+      },
+      "activity_user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "activity_type_id": {
+        "type": "many2one",
+        "relation": "mail.activity.type"
+      },
+      "message_follower_ids": {
+        "type": "one2many",
+        "relation": "mail.followers"
+      },
+      "message_partner_ids": {
+        "type": "many2many",
+        "relation": "res.partner"
+      },
+      "message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "rating_ids": {
+        "type": "one2many",
+        "relation": "rating.rating"
+      },
+      "website_message_ids": {
+        "type": "one2many",
+        "relation": "mail.message"
+      },
+      "backorder_id": {
+        "type": "many2one",
+        "relation": "stock.picking"
+      },
+      "backorder_ids": {
+        "type": "one2many",
+        "relation": "stock.picking"
+      },
+      "return_id": {
+        "type": "many2one",
+        "relation": "stock.picking"
+      },
+      "return_ids": {
+        "type": "one2many",
+        "relation": "stock.picking"
+      },
+      "reference_ids": {
+        "type": "many2many",
+        "relation": "stock.reference"
+      },
+      "location_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "location_dest_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "move_ids": {
+        "type": "one2many",
+        "relation": "stock.move"
+      },
+      "picking_type_id": {
+        "type": "many2one",
+        "relation": "stock.picking.type"
+      },
+      "warehouse_address_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "partner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "user_id": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "move_line_ids": {
+        "type": "one2many",
+        "relation": "stock.move.line"
+      },
+      "package_history_ids": {
+        "type": "many2many",
+        "relation": "stock.package.history"
+      },
+      "owner_id": {
+        "type": "many2one",
+        "relation": "res.partner"
+      },
+      "product_id": {
+        "type": "many2one",
+        "relation": "product.product"
+      },
+      "lot_id": {
+        "type": "many2one",
+        "relation": "stock.lot"
+      },
+      "partner_country_id": {
+        "type": "many2one",
+        "relation": "res.country"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "project_id": {
+        "type": "many2one",
+        "relation": "project.project"
+      },
+      "pos_session_id": {
+        "type": "many2one",
+        "relation": "pos.session"
+      },
+      "pos_order_id": {
+        "type": "many2one",
+        "relation": "pos.order"
+      }
+    },
+    "stock.location": {
+      "location_id": {
+        "type": "many2one",
+        "relation": "stock.location"
+      },
+      "child_ids": {
+        "type": "one2many",
+        "relation": "stock.location"
+      },
+      "child_internal_location_ids": {
+        "type": "many2many",
+        "relation": "stock.location"
+      },
+      "company_id": {
+        "type": "many2one",
+        "relation": "res.company"
+      },
+      "removal_strategy_id": {
+        "type": "many2one",
+        "relation": "product.removal"
+      },
+      "putaway_rule_ids": {
+        "type": "one2many",
+        "relation": "stock.putaway.rule"
+      },
+      "quant_ids": {
+        "type": "one2many",
+        "relation": "stock.quant"
+      },
+      "warehouse_view_ids": {
+        "type": "one2many",
+        "relation": "stock.warehouse"
+      },
+      "warehouse_id": {
+        "type": "many2one",
+        "relation": "stock.warehouse"
+      },
+      "storage_category_id": {
+        "type": "many2one",
+        "relation": "stock.storage.category"
+      },
+      "outgoing_move_line_ids": {
+        "type": "one2many",
+        "relation": "stock.move.line"
+      },
+      "incoming_move_line_ids": {
+        "type": "one2many",
+        "relation": "stock.move.line"
+      },
+      "create_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "write_uid": {
+        "type": "many2one",
+        "relation": "res.users"
+      },
+      "valuation_account_id": {
+        "type": "many2one",
+        "relation": "account.account"
+      }
+    }
+  },
+  "pos.config_fields": {
+    "id": "integer",
+    "display_name": "char",
+    "access_token": "char",
+    "name": "char",
+    "printer_ids": "many2many",
+    "is_order_printer": "boolean",
+    "is_installed_account_accountant": "boolean",
+    "picking_type_id": "many2one",
+    "journal_id": "many2one",
+    "invoice_journal_id": "many2one",
+    "currency_id": "many2one",
+    "order_seq_id": "many2one",
+    "order_backend_seq_id": "many2one",
+    "order_line_seq_id": "many2one",
+    "device_seq_id": "many2one",
+    "iface_cashdrawer": "boolean",
+    "iface_electronic_scale": "boolean",
+    "iface_print_via_proxy": "boolean",
+    "iface_scan_via_proxy": "boolean",
+    "iface_big_scrollbars": "boolean",
+    "iface_group_by_categ": "boolean",
+    "iface_print_auto": "boolean",
+    "iface_print_skip_screen": "boolean",
+    "iface_tax_included": "selection",
+    "iface_available_categ_ids": "many2many",
+    "customer_display_bg_img": "binary",
+    "customer_display_bg_img_name": "char",
+    "restrict_price_control": "boolean",
+    "is_margins_costs_accessible_to_every_user": "boolean",
+    "cash_control": "boolean",
+    "set_maximum_difference": "boolean",
+    "receipt_header": "text",
+    "receipt_footer": "text",
+    "basic_receipt": "boolean",
+    "proxy_ip": "char",
+    "active": "boolean",
+    "uuid": "char",
+    "session_ids": "one2many",
+    "current_session_id": "many2one",
+    "current_session_state": "char",
+    "number_of_rescue_session": "integer",
+    "last_session_closing_cash": "float",
+    "last_session_closing_date": "date",
+    "pos_session_username": "char",
+    "pos_session_state": "char",
+    "pos_session_duration": "char",
+    "pricelist_id": "many2one",
+    "available_pricelist_ids": "many2many",
+    "company_id": "many2one",
+    "group_pos_manager_id": "many2one",
+    "group_pos_user_id": "many2one",
+    "iface_tipproduct": "boolean",
+    "tip_product_id": "many2one",
+    "fiscal_position_ids": "many2many",
+    "default_fiscal_position_id": "many2one",
+    "default_bill_ids": "many2many",
+    "use_pricelist": "boolean",
+    "use_presets": "boolean",
+    "default_preset_id": "many2one",
+    "available_preset_ids": "many2many",
+    "tax_regime_selection": "boolean",
+    "limit_categories": "boolean",
+    "module_pos_restaurant": "boolean",
+    "module_pos_avatax": "boolean",
+    "module_pos_discount": "boolean",
+    "module_pos_appointment": "boolean",
+    "is_posbox": "boolean",
+    "is_header_or_footer": "boolean",
+    "module_pos_hr": "boolean",
+    "amount_authorized_diff": "float",
+    "payment_method_ids": "many2many",
+    "company_has_template": "boolean",
+    "current_user_id": "many2one",
+    "other_devices": "boolean",
+    "rounding_method": "many2one",
+    "cash_rounding": "boolean",
+    "only_round_cash_method": "boolean",
+    "has_active_session": "boolean",
+    "manual_discount": "boolean",
+    "ship_later": "boolean",
+    "warehouse_id": "many2one",
+    "route_id": "many2one",
+    "picking_policy": "selection",
+    "auto_validate_terminal_payment": "boolean",
+    "trusted_config_ids": "many2many",
+    "show_product_images": "boolean",
+    "show_category_images": "boolean",
+    "note_ids": "many2many",
+    "module_pos_sms": "boolean",
+    "is_closing_entry_by_product": "boolean",
+    "order_edit_tracking": "boolean",
+    "last_data_change": "datetime",
+    "fallback_nomenclature_id": "many2one",
+    "epson_printer_ip": "char",
+    "use_fast_payment": "boolean",
+    "fast_payment_method_ids": "many2many",
+    "statistics_for_current_session": "json",
+    "create_uid": "many2one",
+    "create_date": "datetime",
+    "write_uid": "many2one",
+    "write_date": "datetime"
+  },
+  "pos.session_fields": {
+    "id": "integer",
+    "display_name": "char",
+    "access_token": "char",
+    "activity_ids": "one2many",
+    "activity_state": "selection",
+    "activity_user_id": "many2one",
+    "activity_type_id": "many2one",
+    "activity_type_icon": "char",
+    "activity_date_deadline": "date",
+    "my_activity_date_deadline": "date",
+    "activity_summary": "char",
+    "activity_exception_decoration": "selection",
+    "activity_exception_icon": "char",
+    "message_is_follower": "boolean",
+    "message_follower_ids": "one2many",
+    "message_partner_ids": "many2many",
+    "message_ids": "one2many",
+    "has_message": "boolean",
+    "message_needaction": "boolean",
+    "message_needaction_counter": "integer",
+    "message_has_error": "boolean",
+    "message_has_error_counter": "integer",
+    "message_attachment_count": "integer",
+    "rating_ids": "one2many",
+    "website_message_ids": "one2many",
+    "message_has_sms_error": "boolean",
+    "company_id": "many2one",
+    "config_id": "many2one",
+    "name": "char",
+    "user_id": "many2one",
+    "currency_id": "many2one",
+    "start_at": "datetime",
+    "stop_at": "datetime",
+    "state": "selection",
+    "opening_notes": "text",
+    "closing_notes": "text",
+    "cash_control": "boolean",
+    "cash_journal_id": "many2one",
+    "cash_register_balance_end_real": "monetary",
+    "cash_register_balance_start": "monetary",
+    "cash_register_balance_end": "monetary",
+    "cash_register_difference": "monetary",
+    "cash_real_transaction": "monetary",
+    "order_ids": "one2many",
+    "order_count": "integer",
+    "statement_line_ids": "one2many",
+    "failed_pickings": "boolean",
+    "picking_count": "integer",
+    "picking_ids": "one2many",
+    "rescue": "boolean",
+    "move_id": "many2one",
+    "payment_method_ids": "many2many",
+    "total_payments_amount": "float",
+    "is_in_company_currency": "boolean",
+    "update_stock_at_closing": "boolean",
+    "bank_payment_ids": "one2many",
+    "create_uid": "many2one",
+    "create_date": "datetime",
+    "write_uid": "many2one",
+    "write_date": "datetime"
+  },
+  "res.users_fields": {
+    "id": "integer",
+    "display_name": "char",
+    "partner_id": "many2one",
+    "login": "char",
+    "password": "char",
+    "new_password": "char",
+    "api_key_ids": "one2many",
+    "signature": "html",
+    "active": "boolean",
+    "active_partner": "boolean",
+    "action_id": "many2one",
+    "log_ids": "one2many",
+    "device_ids": "one2many",
+    "login_date": "datetime",
+    "share": "boolean",
+    "companies_count": "integer",
+    "tz_offset": "char",
+    "res_users_settings_ids": "one2many",
+    "res_users_settings_id": "many2one",
+    "company_id": "many2one",
+    "company_ids": "many2many",
+    "name": "char",
+    "email": "char",
+    "email_domain_placeholder": "char",
+    "phone": "char",
+    "group_ids": "many2many",
+    "all_group_ids": "many2many",
+    "accesses_count": "integer",
+    "rules_count": "integer",
+    "groups_count": "integer",
+    "view_group_hierarchy": "json",
+    "role": "selection",
+    "create_uid": "many2one",
+    "create_date": "datetime",
+    "write_uid": "many2one",
+    "write_date": "datetime",
+    "totp_secret": "char",
+    "totp_last_counter": "integer",
+    "totp_enabled": "boolean",
+    "totp_trusted_device_ids": "one2many",
+    "resource_ids": "one2many",
+    "resource_calendar_id": "many2one",
+    "tour_enabled": "boolean",
+    "auth_passkey_key_ids": "one2many",
+    "role_ids": "many2many",
+    "can_edit_role": "boolean",
+    "notification_type": "selection",
+    "presence_ids": "one2many",
+    "out_of_office_from": "datetime",
+    "out_of_office_to": "datetime",
+    "out_of_office_message": "html",
+    "is_out_of_office": "boolean",
+    "im_status": "char",
+    "manual_im_status": "selection",
+    "outgoing_mail_server_id": "many2one",
+    "outgoing_mail_server_type": "selection",
+    "has_external_mail_server": "boolean",
+    "is_in_call": "boolean",
+    "state": "selection",
+    "odoobot_state": "selection",
+    "odoobot_failed": "boolean",
+    "favorite_project_ids": "many2many",
+    "message_is_follower": "boolean",
+    "message_follower_ids": "one2many",
+    "message_partner_ids": "many2many",
+    "message_ids": "one2many",
+    "has_message": "boolean",
+    "message_needaction": "boolean",
+    "message_needaction_counter": "integer",
+    "message_has_error": "boolean",
+    "message_has_error_counter": "integer",
+    "message_attachment_count": "integer",
+    "rating_ids": "one2many",
+    "website_message_ids": "one2many",
+    "message_has_sms_error": "boolean",
+    "email_normalized": "char",
+    "is_blacklisted": "boolean",
+    "message_bounce": "integer",
+    "activity_ids": "one2many",
+    "activity_state": "selection",
+    "activity_user_id": "many2one",
+    "activity_type_id": "many2one",
+    "activity_type_icon": "char",
+    "activity_date_deadline": "date",
+    "my_activity_date_deadline": "date",
+    "activity_summary": "char",
+    "activity_exception_decoration": "selection",
+    "activity_exception_icon": "char",
+    "properties": "properties",
+    "properties_base_definition_id": "many2one",
+    "image_1920": "binary",
+    "image_1024": "binary",
+    "image_512": "binary",
+    "image_256": "binary",
+    "image_128": "binary",
+    "avatar_1920": "binary",
+    "avatar_1024": "binary",
+    "avatar_512": "binary",
+    "avatar_256": "binary",
+    "avatar_128": "binary",
+    "complete_name": "char",
+    "parent_id": "many2one",
+    "parent_name": "char",
+    "child_ids": "one2many",
+    "ref": "char",
+    "lang": "selection",
+    "active_lang_count": "integer",
+    "tz": "selection",
+    "user_id": "many2one",
+    "vat": "char",
+    "vat_label": "char",
+    "same_vat_partner_id": "many2one",
+    "same_company_registry_partner_id": "many2one",
+    "company_registry": "char",
+    "company_registry_label": "char",
+    "company_registry_placeholder": "char",
+    "bank_ids": "one2many",
+    "website": "char",
+    "comment": "html",
+    "category_id": "many2many",
+    "employee": "boolean",
+    "function": "char",
+    "type": "selection",
+    "type_address_label": "char",
+    "street": "char",
+    "street2": "char",
+    "zip": "char",
+    "city": "char",
+    "state_id": "many2one",
+    "country_id": "many2one",
+    "country_code": "char",
+    "partner_latitude": "float",
+    "partner_longitude": "float",
+    "email_formatted": "char",
+    "is_company": "boolean",
+    "is_public": "boolean",
+    "industry_id": "many2one",
+    "company_type": "selection",
+    "color": "integer",
+    "user_ids": "one2many",
+    "main_user_id": "many2one",
+    "partner_share": "boolean",
+    "contact_address": "char",
+    "commercial_partner_id": "many2one",
+    "commercial_company_name": "char",
+    "company_name": "char",
+    "barcode": "char",
+    "self": "many2one",
+    "application_statistics": "json",
+    "channel_ids": "many2many",
+    "channel_member_ids": "one2many",
+    "rtc_session_ids": "one2many",
+    "contact_address_inline": "char",
+    "offline_since": "datetime",
+    "signup_type": "char",
+    "phone_sanitized": "char",
+    "phone_sanitized_blacklisted": "boolean",
+    "phone_blacklisted": "boolean",
+    "phone_mobile_search": "char",
+    "property_product_pricelist": "many2one",
+    "specific_property_product_pricelist": "many2one",
+    "payment_token_ids": "one2many",
+    "payment_token_count": "integer",
+    "fiscal_country_codes": "char",
+    "fiscal_country_group_codes": "json",
+    "partner_vat_placeholder": "char",
+    "partner_company_registry_placeholder": "char",
+    "duplicate_bank_partner_ids": "many2many",
+    "credit": "monetary",
+    "credit_to_invoice": "monetary",
+    "credit_limit": "float",
+    "use_partner_credit_limit": "boolean",
+    "show_credit_limit": "boolean",
+    "days_sales_outstanding": "float",
+    "debit": "monetary",
+    "total_invoiced": "monetary",
+    "currency_id": "many2one",
+    "property_account_payable_id": "many2one",
+    "property_account_receivable_id": "many2one",
+    "property_account_position_id": "many2one",
+    "property_payment_term_id": "many2one",
+    "property_supplier_payment_term_id": "many2one",
+    "ref_company_ids": "one2many",
+    "supplier_invoice_count": "integer",
+    "account_move_count": "integer",
+    "invoice_ids": "one2many",
+    "contract_ids": "one2many",
+    "bank_account_count": "integer",
+    "trust": "selection",
+    "ignore_abnormal_invoice_date": "boolean",
+    "ignore_abnormal_invoice_amount": "boolean",
+    "invoice_sending_method": "selection",
+    "invoice_edi_format": "selection",
+    "invoice_edi_format_store": "char",
+    "display_invoice_edi_format": "boolean",
+    "invoice_template_pdf_report_id": "many2one",
+    "available_invoice_template_pdf_report_ids": "one2many",
+    "display_invoice_template_pdf_report_id": "boolean",
+    "supplier_rank": "integer",
+    "customer_rank": "integer",
+    "autopost_bills": "selection",
+    "property_outbound_payment_method_line_id": "many2one",
+    "property_inbound_payment_method_line_id": "many2one",
+    "project_ids": "one2many",
+    "task_ids": "one2many",
+    "task_count": "integer",
+    "property_stock_customer": "many2one",
+    "property_stock_supplier": "many2one",
+    "picking_warn_msg": "text",
+    "global_location_number": "char",
+    "is_ubl_format": "boolean",
+    "is_peppol_edi_format": "boolean",
+    "peppol_endpoint": "char",
+    "peppol_eas": "selection",
+    "available_peppol_eas": "json",
+    "vies_valid": "boolean",
+    "perform_vies_validation": "boolean",
+    "pos_order_count": "integer",
+    "pos_order_ids": "one2many",
+    "pos_contact_address": "char",
+    "invoice_emails": "char",
+    "fiscal_position_id": "many2one",
+    "l10n_id_tku": "char",
+    "l10n_id_buyer_document_type": "selection",
+    "l10n_id_buyer_document_number": "char",
+    "l10n_id_nik": "char",
+    "l10n_id_pkp": "boolean",
+    "l10n_id_kode_transaksi": "selection"
+  }
+}

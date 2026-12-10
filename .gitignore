@@ -1,0 +1,7 @@
+backups/
+**/*credentials*
+**/*browser_state*
+**/__pycache__/
+*.dump
+*.tar.gz
+*.pyc

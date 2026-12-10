@@ -1,0 +1,2090 @@
+{
+  "database": "kopma_paper19_v1_test",
+  "time": "2026-11-26T09:40:20.316844",
+  "orders": [
+    {
+      "id": 53,
+      "uuid": "4f237243-4ec2-48f2-8686-3d1a3705259b",
+      "pos_reference": "2613-1-000013",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        54
+      ],
+      "picking_ids": [
+        55
+      ]
+    },
+    {
+      "id": 47,
+      "uuid": "77a6f2ab-a631-48ec-acbf-151cb792210f",
+      "pos_reference": "2613-2-000001",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        48
+      ],
+      "picking_ids": [
+        49
+      ]
+    },
+    {
+      "id": 52,
+      "uuid": "b6e25295-9056-4ccc-ad4d-5c2f525aae39",
+      "pos_reference": "2613-1-000012",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        53
+      ],
+      "picking_ids": [
+        54
+      ]
+    },
+    {
+      "id": 51,
+      "uuid": "c0841c7a-00ba-4b26-9aa6-1c28734efb44",
+      "pos_reference": "2613-1-000011",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        52
+      ],
+      "picking_ids": [
+        53
+      ]
+    },
+    {
+      "id": 50,
+      "uuid": "0832b3cf-f41a-4310-8486-82cbb4d557c1",
+      "pos_reference": "2613-1-000010",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        51
+      ],
+      "picking_ids": [
+        52
+      ]
+    },
+    {
+      "id": 49,
+      "uuid": "614d768a-407f-4731-8932-68e40e40e1a9",
+      "pos_reference": "2613-1-000009",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        50
+      ],
+      "picking_ids": [
+        51
+      ]
+    },
+    {
+      "id": 48,
+      "uuid": "071d42f3-08a8-4c69-a02a-548ac8c3f029",
+      "pos_reference": "2613-1-000008",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        49
+      ],
+      "picking_ids": [
+        50
+      ]
+    },
+    {
+      "id": 46,
+      "uuid": "416d2c68-3b6d-40d1-9654-c9c2c6046c0b",
+      "pos_reference": "2613-1-000007",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        47
+      ],
+      "picking_ids": [
+        48
+      ]
+    },
+    {
+      "id": 45,
+      "uuid": "c452490f-c08e-49d6-a6b7-b4ffdebd929d",
+      "pos_reference": "2613-1-000006",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        46
+      ],
+      "picking_ids": [
+        47
+      ]
+    },
+    {
+      "id": 44,
+      "uuid": "5523642f-c07b-448e-89f9-c736156f1e47",
+      "pos_reference": "2613-1-000005",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        45
+      ],
+      "picking_ids": [
+        46
+      ]
+    },
+    {
+      "id": 43,
+      "uuid": "cb31ab71-4a99-41c5-ba06-2a18d95fdc0d",
+      "pos_reference": "2613-1-000004",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        44
+      ],
+      "picking_ids": [
+        45
+      ]
+    },
+    {
+      "id": 42,
+      "uuid": "c8a7e19b-7a07-4d4b-8a1b-abd76d9a8d2c",
+      "pos_reference": "2613-1-000003",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        43
+      ],
+      "picking_ids": [
+        44
+      ]
+    },
+    {
+      "id": 41,
+      "uuid": "8de74609-83e6-40a7-8d00-2602568c5ae6",
+      "pos_reference": "2613-1-000002",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        42
+      ],
+      "picking_ids": [
+        43
+      ]
+    },
+    {
+      "id": 40,
+      "uuid": "06fb52c8-b3d2-43f3-89ce-6ba4db66a835",
+      "pos_reference": "2613-1-000001",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        41
+      ],
+      "picking_ids": [
+        42
+      ]
+    },
+    {
+      "id": 39,
+      "uuid": "424baa65-eef8-465e-967b-2e7b0eafbbe7",
+      "pos_reference": "2612-1-000007",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        40
+      ],
+      "picking_ids": [
+        41
+      ]
+    },
+    {
+      "id": 38,
+      "uuid": "9453d874-b843-45c0-b3af-b9293bdda60c",
+      "pos_reference": "2612-1-000006",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        39
+      ],
+      "picking_ids": [
+        40
+      ]
+    },
+    {
+      "id": 37,
+      "uuid": "974b7481-1490-4b06-896a-042c14a7685a",
+      "pos_reference": "2612-1-000005",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        38
+      ],
+      "picking_ids": [
+        39
+      ]
+    },
+    {
+      "id": 36,
+      "uuid": "3a865111-b84a-48d2-8a73-ffaa09ad8ea5",
+      "pos_reference": "2612-1-000004",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        37
+      ],
+      "picking_ids": [
+        38
+      ]
+    },
+    {
+      "id": 35,
+      "uuid": "499e8ec7-acc7-4d52-9c4f-05e8da4ec372",
+      "pos_reference": "2612-1-000003",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        36
+      ],
+      "picking_ids": [
+        37
+      ]
+    },
+    {
+      "id": 34,
+      "uuid": "60169927-185d-425d-bbd7-238cc88f2cb8",
+      "pos_reference": "2612-1-000002",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        35
+      ],
+      "picking_ids": [
+        36
+      ]
+    },
+    {
+      "id": 33,
+      "uuid": "7c134915-c1b7-4c8e-88f0-aedcef1c9a74",
+      "pos_reference": "2612-1-000001",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        34
+      ],
+      "picking_ids": [
+        35
+      ]
+    },
+    {
+      "id": 32,
+      "uuid": "15a28c39-82b7-4220-83fd-27f9deb0c1f6",
+      "pos_reference": "2611-1-000007",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        33
+      ],
+      "picking_ids": [
+        34
+      ]
+    },
+    {
+      "id": 31,
+      "uuid": "95952b18-5714-4988-801b-fb227924c12c",
+      "pos_reference": "2611-1-000006",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        32
+      ],
+      "picking_ids": [
+        33
+      ]
+    },
+    {
+      "id": 30,
+      "uuid": "66d738d5-e5fb-4989-a6ae-bb535d048024",
+      "pos_reference": "2611-1-000005",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        31
+      ],
+      "picking_ids": [
+        32
+      ]
+    },
+    {
+      "id": 29,
+      "uuid": "cfe1f6b5-b3cc-4bd3-94d0-147fa16b70e2",
+      "pos_reference": "2611-1-000004",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        30
+      ],
+      "picking_ids": [
+        31
+      ]
+    },
+    {
+      "id": 28,
+      "uuid": "041e4657-2a77-4c36-bd8c-a574d731981c",
+      "pos_reference": "2611-1-000003",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        29
+      ],
+      "picking_ids": [
+        30
+      ]
+    },
+    {
+      "id": 27,
+      "uuid": "0bb48297-247a-465a-bef3-36081b925d35",
+      "pos_reference": "2611-1-000002",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        28
+      ],
+      "picking_ids": [
+        29
+      ]
+    },
+    {
+      "id": 26,
+      "uuid": "7b200018-cd54-45e6-83e5-b1f5d850c1dd",
+      "pos_reference": "2611-1-000001",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        27
+      ],
+      "picking_ids": [
+        28
+      ]
+    },
+    {
+      "id": 25,
+      "uuid": "848ca7c9-35b7-41ef-9f12-01366e1f50b7",
+      "pos_reference": "2610-1-000001",
+      "state": "paid",
+      "amount_total": 6000.0,
+      "payment_ids": [
+        26,
+        25
+      ],
+      "picking_ids": [
+        27
+      ]
+    },
+    {
+      "id": 24,
+      "uuid": "9dd15a79-2d18-4fb6-a0c9-f9a10d5d4c86",
+      "pos_reference": "269-1-000013",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        24
+      ],
+      "picking_ids": [
+        24
+      ]
+    },
+    {
+      "id": 18,
+      "uuid": "5e5e58e3-7dfc-4fa0-aa3b-f5e5c8ceb863",
+      "pos_reference": "266-2-000001",
+      "state": "done",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        18
+      ],
+      "picking_ids": [
+        18
+      ]
+    },
+    {
+      "id": 23,
+      "uuid": "0c1cb524-19f8-469b-868a-3d0786c6023f",
+      "pos_reference": "269-1-000012",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        23
+      ],
+      "picking_ids": [
+        23
+      ]
+    },
+    {
+      "id": 22,
+      "uuid": "4837ccfe-3638-451e-bba0-d8ace9ac827b",
+      "pos_reference": "269-1-000011",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        22
+      ],
+      "picking_ids": [
+        22
+      ]
+    },
+    {
+      "id": 21,
+      "uuid": "04d90cec-c09f-42f0-84a3-1557f5826e46",
+      "pos_reference": "269-1-000010",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        21
+      ],
+      "picking_ids": [
+        21
+      ]
+    },
+    {
+      "id": 20,
+      "uuid": "7701e1ae-5c66-4b67-84b3-9d9ac019dd4a",
+      "pos_reference": "269-1-000009",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        20
+      ],
+      "picking_ids": [
+        20
+      ]
+    },
+    {
+      "id": 19,
+      "uuid": "0be31ee9-5543-4d4d-998d-eb5eb4e19ed7",
+      "pos_reference": "269-1-000008",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        19
+      ],
+      "picking_ids": [
+        19
+      ]
+    },
+    {
+      "id": 17,
+      "uuid": "f05b9817-0af6-4d95-8405-1b6a70f00b29",
+      "pos_reference": "269-1-000007",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        17
+      ],
+      "picking_ids": [
+        17
+      ]
+    },
+    {
+      "id": 16,
+      "uuid": "ba63375b-dccc-4399-abe2-0bb59d2245d0",
+      "pos_reference": "269-1-000006",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        16
+      ],
+      "picking_ids": [
+        16
+      ]
+    },
+    {
+      "id": 15,
+      "uuid": "c25bed23-ac02-4eec-83c5-c927e07c495e",
+      "pos_reference": "269-1-000005",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        15
+      ],
+      "picking_ids": [
+        15
+      ]
+    },
+    {
+      "id": 14,
+      "uuid": "3fe1220d-7c8e-41da-b820-1b015bf701f1",
+      "pos_reference": "269-1-000004",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        14
+      ],
+      "picking_ids": [
+        14
+      ]
+    },
+    {
+      "id": 13,
+      "uuid": "ca1f2952-239d-48af-9c87-1102ea69bf15",
+      "pos_reference": "269-1-000003",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        13
+      ],
+      "picking_ids": [
+        13
+      ]
+    },
+    {
+      "id": 12,
+      "uuid": "3df70808-9688-44dc-8f72-1a7035944822",
+      "pos_reference": "269-1-000002",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        12
+      ],
+      "picking_ids": [
+        12
+      ]
+    },
+    {
+      "id": 11,
+      "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+      "pos_reference": "269-1-000001",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        11
+      ],
+      "picking_ids": [
+        11
+      ]
+    },
+    {
+      "id": 10,
+      "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+      "pos_reference": "268-1-000001",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        10
+      ],
+      "picking_ids": [
+        10
+      ]
+    },
+    {
+      "id": 9,
+      "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+      "pos_reference": "267-1-000001",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        9
+      ],
+      "picking_ids": [
+        9
+      ]
+    },
+    {
+      "id": 8,
+      "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+      "pos_reference": "266-1-000001",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        8
+      ],
+      "picking_ids": [
+        8
+      ]
+    },
+    {
+      "id": 7,
+      "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+      "pos_reference": "261-1-000001",
+      "state": "paid",
+      "amount_total": 6000.0,
+      "payment_ids": [
+        7
+      ],
+      "picking_ids": [
+        7
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "id": 54,
+      "pos_order_id": [
+        53,
+        "Kasir 1 - KOPMA Padang Bulan - 000013"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 53,
+      "pos_order_id": [
+        52,
+        "Kasir 1 - KOPMA Padang Bulan - 000012"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 52,
+      "pos_order_id": [
+        51,
+        "Kasir 1 - KOPMA Padang Bulan - 000011"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 51,
+      "pos_order_id": [
+        50,
+        "Kasir 1 - KOPMA Padang Bulan - 000010"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 50,
+      "pos_order_id": [
+        49,
+        "Kasir 1 - KOPMA Padang Bulan - 000009"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 49,
+      "pos_order_id": [
+        48,
+        "Kasir 1 - KOPMA Padang Bulan - 000008"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 48,
+      "pos_order_id": [
+        47,
+        "KOPMA \u2014 Kasir 2 - 000001"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        2,
+        "Tunai Kasir 2"
+      ]
+    },
+    {
+      "id": 47,
+      "pos_order_id": [
+        46,
+        "Kasir 1 - KOPMA Padang Bulan - 000007"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 46,
+      "pos_order_id": [
+        45,
+        "Kasir 1 - KOPMA Padang Bulan - 000006"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 45,
+      "pos_order_id": [
+        44,
+        "Kasir 1 - KOPMA Padang Bulan - 000005"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 44,
+      "pos_order_id": [
+        43,
+        "Kasir 1 - KOPMA Padang Bulan - 000004"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 43,
+      "pos_order_id": [
+        42,
+        "Kasir 1 - KOPMA Padang Bulan - 000003"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 42,
+      "pos_order_id": [
+        41,
+        "Kasir 1 - KOPMA Padang Bulan - 000002"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 41,
+      "pos_order_id": [
+        40,
+        "Kasir 1 - KOPMA Padang Bulan - 000001"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 40,
+      "pos_order_id": [
+        39,
+        "Kasir 1 - KOPMA Padang Bulan - 000007"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 39,
+      "pos_order_id": [
+        38,
+        "Kasir 1 - KOPMA Padang Bulan - 000006"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 38,
+      "pos_order_id": [
+        37,
+        "Kasir 1 - KOPMA Padang Bulan - 000005"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 37,
+      "pos_order_id": [
+        36,
+        "Kasir 1 - KOPMA Padang Bulan - 000004"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 36,
+      "pos_order_id": [
+        35,
+        "Kasir 1 - KOPMA Padang Bulan - 000003"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 35,
+      "pos_order_id": [
+        34,
+        "Kasir 1 - KOPMA Padang Bulan - 000002"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 34,
+      "pos_order_id": [
+        33,
+        "Kasir 1 - KOPMA Padang Bulan - 000001"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 33,
+      "pos_order_id": [
+        32,
+        "Kasir 1 - KOPMA Padang Bulan - 000007"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 32,
+      "pos_order_id": [
+        31,
+        "Kasir 1 - KOPMA Padang Bulan - 000006"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 31,
+      "pos_order_id": [
+        30,
+        "Kasir 1 - KOPMA Padang Bulan - 000005"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 30,
+      "pos_order_id": [
+        29,
+        "Kasir 1 - KOPMA Padang Bulan - 000004"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 29,
+      "pos_order_id": [
+        28,
+        "Kasir 1 - KOPMA Padang Bulan - 000003"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 28,
+      "pos_order_id": [
+        27,
+        "Kasir 1 - KOPMA Padang Bulan - 000002"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 27,
+      "pos_order_id": [
+        26,
+        "Kasir 1 - KOPMA Padang Bulan - 000001"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 26,
+      "pos_order_id": [
+        25,
+        "Kasir 1 - KOPMA Padang Bulan - 000001"
+      ],
+      "amount": -4000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 25,
+      "pos_order_id": [
+        25,
+        "Kasir 1 - KOPMA Padang Bulan - 000001"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 24,
+      "pos_order_id": [
+        24,
+        "Kasir 1 - KOPMA Padang Bulan - 000013"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 23,
+      "pos_order_id": [
+        23,
+        "Kasir 1 - KOPMA Padang Bulan - 000012"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 22,
+      "pos_order_id": [
+        22,
+        "Kasir 1 - KOPMA Padang Bulan - 000011"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 21,
+      "pos_order_id": [
+        21,
+        "Kasir 1 - KOPMA Padang Bulan - 000010"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 20,
+      "pos_order_id": [
+        20,
+        "Kasir 1 - KOPMA Padang Bulan - 000009"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 19,
+      "pos_order_id": [
+        19,
+        "Kasir 1 - KOPMA Padang Bulan - 000008"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 18,
+      "pos_order_id": [
+        18,
+        "KOPMA \u2014 Kasir 2 - 000001"
+      ],
+      "amount": 10000.0,
+      "payment_method_id": [
+        2,
+        "Tunai Kasir 2"
+      ]
+    },
+    {
+      "id": 17,
+      "pos_order_id": [
+        17,
+        "Kasir 1 - KOPMA Padang Bulan - 000007"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 16,
+      "pos_order_id": [
+        16,
+        "Kasir 1 - KOPMA Padang Bulan - 000006"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 15,
+      "pos_order_id": [
+        15,
+        "Kasir 1 - KOPMA Padang Bulan - 000005"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 14,
+      "pos_order_id": [
+        14,
+        "Kasir 1 - KOPMA Padang Bulan - 000004"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 13,
+      "pos_order_id": [
+        13,
+        "Kasir 1 - KOPMA Padang Bulan - 000003"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 12,
+      "pos_order_id": [
+        12,
+        "Kasir 1 - KOPMA Padang Bulan - 000002"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 11,
+      "pos_order_id": [
+        11,
+        "Kasir 1 - KOPMA Padang Bulan - 000001"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 10,
+      "pos_order_id": [
+        10,
+        "Kasir 1 - KOPMA Padang Bulan - 000001"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 9,
+      "pos_order_id": [
+        9,
+        "Kasir 1 - KOPMA Padang Bulan - 000001"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 8,
+      "pos_order_id": [
+        8,
+        "Kasir 1 - KOPMA Padang Bulan - 000001"
+      ],
+      "amount": 2000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    },
+    {
+      "id": 7,
+      "pos_order_id": [
+        7,
+        "Kasir 1 - KOPMA Padang Bulan - 000001"
+      ],
+      "amount": 6000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "id": 17,
+      "product_id": [
+        6,
+        "[KPM-005] Biskuit"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        7,
+        "WH/POS/00007"
+      ]
+    },
+    {
+      "id": 38,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        8,
+        "WH/POS/00008"
+      ]
+    },
+    {
+      "id": 39,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        9,
+        "WH/POS/00009"
+      ]
+    },
+    {
+      "id": 40,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        10,
+        "WH/POS/00010"
+      ]
+    },
+    {
+      "id": 41,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        11,
+        "WH/POS/00011"
+      ]
+    },
+    {
+      "id": 42,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        12,
+        "WH/POS/00012"
+      ]
+    },
+    {
+      "id": 43,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        13,
+        "WH/POS/00013"
+      ]
+    },
+    {
+      "id": 44,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        14,
+        "WH/POS/00014"
+      ]
+    },
+    {
+      "id": 45,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        15,
+        "WH/POS/00015"
+      ]
+    },
+    {
+      "id": 46,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        16,
+        "WH/POS/00016"
+      ]
+    },
+    {
+      "id": 47,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        17,
+        "WH/POS/00017"
+      ]
+    },
+    {
+      "id": 48,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        18,
+        "WH/POS/00018"
+      ]
+    },
+    {
+      "id": 49,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        19,
+        "WH/POS/00019"
+      ]
+    },
+    {
+      "id": 50,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        20,
+        "WH/POS/00020"
+      ]
+    },
+    {
+      "id": 51,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        21,
+        "WH/POS/00021"
+      ]
+    },
+    {
+      "id": 52,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        22,
+        "WH/POS/00022"
+      ]
+    },
+    {
+      "id": 53,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        23,
+        "WH/POS/00023"
+      ]
+    },
+    {
+      "id": 54,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        24,
+        "WH/POS/00024"
+      ]
+    },
+    {
+      "id": 58,
+      "product_id": [
+        2,
+        "[KPM-001] Air Mineral 600 ml"
+      ],
+      "quantity": 2.0,
+      "state": "done",
+      "picking_id": [
+        27,
+        "WH/POS/00025"
+      ]
+    },
+    {
+      "id": 61,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        28,
+        "WH/POS/00026"
+      ]
+    },
+    {
+      "id": 62,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        29,
+        "WH/POS/00027"
+      ]
+    },
+    {
+      "id": 63,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        30,
+        "WH/POS/00028"
+      ]
+    },
+    {
+      "id": 64,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        31,
+        "WH/POS/00029"
+      ]
+    },
+    {
+      "id": 65,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        32,
+        "WH/POS/00030"
+      ]
+    },
+    {
+      "id": 66,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        33,
+        "WH/POS/00031"
+      ]
+    },
+    {
+      "id": 67,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        34,
+        "WH/POS/00032"
+      ]
+    },
+    {
+      "id": 70,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        35,
+        "WH/POS/00033"
+      ]
+    },
+    {
+      "id": 71,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        36,
+        "WH/POS/00034"
+      ]
+    },
+    {
+      "id": 72,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        37,
+        "WH/POS/00035"
+      ]
+    },
+    {
+      "id": 73,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        38,
+        "WH/POS/00036"
+      ]
+    },
+    {
+      "id": 74,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        39,
+        "WH/POS/00037"
+      ]
+    },
+    {
+      "id": 75,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        40,
+        "WH/POS/00038"
+      ]
+    },
+    {
+      "id": 76,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        41,
+        "WH/POS/00039"
+      ]
+    },
+    {
+      "id": 79,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        42,
+        "WH/POS/00040"
+      ]
+    },
+    {
+      "id": 80,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        43,
+        "WH/POS/00041"
+      ]
+    },
+    {
+      "id": 81,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        44,
+        "WH/POS/00042"
+      ]
+    },
+    {
+      "id": 82,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        45,
+        "WH/POS/00043"
+      ]
+    },
+    {
+      "id": 83,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        46,
+        "WH/POS/00044"
+      ]
+    },
+    {
+      "id": 84,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        47,
+        "WH/POS/00045"
+      ]
+    },
+    {
+      "id": 85,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        48,
+        "WH/POS/00046"
+      ]
+    },
+    {
+      "id": 86,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        49,
+        "WH/POS/00047"
+      ]
+    },
+    {
+      "id": 87,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        50,
+        "WH/POS/00048"
+      ]
+    },
+    {
+      "id": 88,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        51,
+        "WH/POS/00049"
+      ]
+    },
+    {
+      "id": 89,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        52,
+        "WH/POS/00050"
+      ]
+    },
+    {
+      "id": 90,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        53,
+        "WH/POS/00051"
+      ]
+    },
+    {
+      "id": 91,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        54,
+        "WH/POS/00052"
+      ]
+    },
+    {
+      "id": 92,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        55,
+        "WH/POS/00053"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": 2,
+      "default_code": "KPM-001",
+      "name": "Air Mineral 600 ml",
+      "qty_available": 28.0,
+      "barcode": "KPMTEST0001",
+      "is_storable": true
+    },
+    {
+      "id": 3,
+      "default_code": "KPM-002",
+      "name": "Teh Kemasan",
+      "qty_available": 25.0,
+      "barcode": "KPMTEST0002",
+      "is_storable": true
+    },
+    {
+      "id": 4,
+      "default_code": "KPM-003",
+      "name": "Susu Kotak",
+      "qty_available": 20.0,
+      "barcode": "KPMTEST0003",
+      "is_storable": true
+    },
+    {
+      "id": 5,
+      "default_code": "KPM-004",
+      "name": "Mi Instan",
+      "qty_available": 40.0,
+      "barcode": "KPMTEST0004",
+      "is_storable": true
+    },
+    {
+      "id": 6,
+      "default_code": "KPM-005",
+      "name": "Biskuit",
+      "qty_available": 19.0,
+      "barcode": "KPMTEST0005",
+      "is_storable": true
+    },
+    {
+      "id": 7,
+      "default_code": "KPM-006",
+      "name": "Roti Kemasan",
+      "qty_available": 15.0,
+      "barcode": "KPMTEST0006",
+      "is_storable": true
+    },
+    {
+      "id": 8,
+      "default_code": "KPM-007",
+      "name": "Pulpen",
+      "qty_available": 25.0,
+      "barcode": "KPMTEST0007",
+      "is_storable": true
+    },
+    {
+      "id": 9,
+      "default_code": "KPM-008",
+      "name": "Buku Tulis",
+      "qty_available": 20.0,
+      "barcode": "KPMTEST0008",
+      "is_storable": true
+    },
+    {
+      "id": 10,
+      "default_code": "KPM-009",
+      "name": "Produk Uji Konflik - Stok 3",
+      "qty_available": -3.0,
+      "barcode": "KPMTEST0009",
+      "is_storable": true
+    },
+    {
+      "id": 11,
+      "default_code": "KPM-010",
+      "name": "Produk Uji Sinkronisasi",
+      "qty_available": 22.0,
+      "barcode": "KPMTEST0010",
+      "is_storable": true
+    },
+    {
+      "id": 12,
+      "default_code": "KPM-011",
+      "name": "Keripik Singkong",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0011",
+      "is_storable": true
+    },
+    {
+      "id": 13,
+      "default_code": "KPM-012",
+      "name": "Wafer Cokelat",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0012",
+      "is_storable": true
+    },
+    {
+      "id": 14,
+      "default_code": "KPM-013",
+      "name": "Kacang Panggang",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0013",
+      "is_storable": true
+    },
+    {
+      "id": 15,
+      "default_code": "KPM-014",
+      "name": "Permen Mint",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0014",
+      "is_storable": true
+    },
+    {
+      "id": 16,
+      "default_code": "KPM-015",
+      "name": "Kopi Botol",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0015",
+      "is_storable": true
+    },
+    {
+      "id": 17,
+      "default_code": "KPM-016",
+      "name": "Jus Jeruk Kotak",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0016",
+      "is_storable": true
+    },
+    {
+      "id": 18,
+      "default_code": "KPM-017",
+      "name": "Minuman Isotonik",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0017",
+      "is_storable": true
+    },
+    {
+      "id": 19,
+      "default_code": "KPM-018",
+      "name": "Bubur Instan",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0018",
+      "is_storable": true
+    },
+    {
+      "id": 20,
+      "default_code": "KPM-019",
+      "name": "Mi Gelas",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0019",
+      "is_storable": true
+    },
+    {
+      "id": 21,
+      "default_code": "KPM-020",
+      "name": "Sup Instan",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0020",
+      "is_storable": true
+    },
+    {
+      "id": 22,
+      "default_code": "KPM-021",
+      "name": "Pensil HB",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0021",
+      "is_storable": true
+    },
+    {
+      "id": 23,
+      "default_code": "KPM-022",
+      "name": "Penghapus",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0022",
+      "is_storable": true
+    },
+    {
+      "id": 24,
+      "default_code": "KPM-023",
+      "name": "Penggaris 30 cm",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0023",
+      "is_storable": true
+    },
+    {
+      "id": 25,
+      "default_code": "KPM-024",
+      "name": "Tisu Saku",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0024",
+      "is_storable": true
+    },
+    {
+      "id": 26,
+      "default_code": "KPM-025",
+      "name": "Masker Satuan",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0025",
+      "is_storable": true
+    },
+    {
+      "id": 27,
+      "default_code": "KPM-026",
+      "name": "Baterai AA Paket",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0026",
+      "is_storable": true
+    },
+    {
+      "id": 28,
+      "default_code": "KPM-027",
+      "name": "Sabun Mandi",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0027",
+      "is_storable": true
+    },
+    {
+      "id": 29,
+      "default_code": "KPM-028",
+      "name": "Pasta Gigi Mini",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0028",
+      "is_storable": true
+    },
+    {
+      "id": 30,
+      "default_code": "KPM-029",
+      "name": "Sampo Sachet Paket",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0029",
+      "is_storable": true
+    },
+    {
+      "id": 31,
+      "default_code": "KPM-030",
+      "name": "Sabun Cuci Piring",
+      "qty_available": 34.0,
+      "barcode": "KPMTEST0030",
+      "is_storable": true
+    }
+  ],
+  "sessions": [
+    {
+      "id": 8,
+      "config_id": [
+        2,
+        "KOPMA \u2014 Kasir 2"
+      ],
+      "state": "opened",
+      "start_at": "2026-11-26 09:33:47",
+      "stop_at": false,
+      "move_id": false
+    },
+    {
+      "id": 7,
+      "config_id": [
+        2,
+        "KOPMA \u2014 Kasir 2"
+      ],
+      "state": "closed",
+      "start_at": "2026-11-26 09:07:38",
+      "stop_at": "2026-11-26 09:14:00.898374",
+      "move_id": [
+        3,
+        "POSS/2026/11/0001 (KOPMA \u2014 Kasir 2/00005)"
+      ]
+    },
+    {
+      "id": 6,
+      "config_id": [
+        1,
+        "Kasir 1 - KOPMA Padang Bulan"
+      ],
+      "state": "opened",
+      "start_at": "2026-11-25 12:33:57",
+      "stop_at": false,
+      "move_id": false
+    }
+  ],
+  "version": "19.0-20260908"
+}

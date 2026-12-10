@@ -1,0 +1,458 @@
+[
+  {
+    "file": "01_login.png",
+    "bytes": 27023,
+    "sha256": "b79841e780adbf480171b150e3ee12a84c7142f483376abac5e246c754b3d64c",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "03_users.png",
+    "bytes": 44212,
+    "sha256": "95a8e082d652e58431dd676fd2d3c324651c1f37c3eec6bb78763734643075e6",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "04_user_rights.png",
+    "bytes": 46407,
+    "sha256": "cdc642ada0361e1ff1ffb88db08d6f572ed2ba4cfd39edbc04f8132fbb442a8e",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "05_products.png",
+    "bytes": 115276,
+    "sha256": "8cf5711c81506102dead38ad1b10bf653d64ae29bd2be90b9244c2f98f76e1f0",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "06_product_detail.png",
+    "bytes": 65069,
+    "sha256": "c874f9cd576cc1f1bf5b05a291bc90a04651cd6cfab44eabc64b00ac83afa33e",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "07_categories.png",
+    "bytes": 29317,
+    "sha256": "63535bf50913425cf81a8ce045f61ee228fd07f7b69c03ec74f0afe65ec9e409",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "08_pos_dashboard.png",
+    "bytes": 27467,
+    "sha256": "601bed402cb615fdfd3922d9f69d885c60a3bd556a0ed7bd0219f16575742038",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "09_kasir1.png",
+    "bytes": 111267,
+    "sha256": "70d60baefd778679ba0877f891bc0d08e2992adf11d838833ae9fdb62c3c7128",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "10_kasir2.png",
+    "bytes": 111268,
+    "sha256": "c5d5a0685242d1cb550ae8819a72e6febbfb11c1acc1453ee675701430fe369e",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "11_cart_quantity2.png",
+    "bytes": 47616,
+    "sha256": "ca1f69ce4451608ef171c42a91d5d71ca9b2617fff538952a0a0f6856f8148aa",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "12_cash_change.png",
+    "bytes": 49591,
+    "sha256": "2c8d271305ff39f8e0939cbb67eb4636d0f0782fb304c75f60e5e8de1b09bf7b",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "13_receipt_change.png",
+    "bytes": 60099,
+    "sha256": "2656f8c57601a73d7d1cd83eb8c1f5a7157b493961822c0a06b354f7711448b2",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "14_orders.png",
+    "bytes": 163432,
+    "sha256": "0859942e7f355562ef1915ea8848e50ae1473f0ae8a431e66812030fe5d5c81a",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "15_inventory.png",
+    "bytes": 24121,
+    "sha256": "daae974c78ced8628d3a35947dcf0a759b9dfeb25a803dc2e818607088d99e87",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "17_stock_moves.png",
+    "bytes": 148370,
+    "sha256": "fb843e0c576a09837e55c6eddf122ddbd155cbedba9e85817174f43f285dfc06",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "24_after_conflict.png",
+    "bytes": 110258,
+    "sha256": "d601d9a5640f0103bdc17abac871443639d3dc5ee53a445d8ae95155e122113d",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "25_sales_report.png",
+    "bytes": 29573,
+    "sha256": "74e21e235ce6726e8e6e65398374991f55e4066537d4996f43eec2e048ec8b42",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "26_stock_report.png",
+    "bytes": 170207,
+    "sha256": "bcb178b2aad6a482ef03eb66c11b71e0dcf688ea1cf5ecb3a63ed9a3924e48d4",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "A_online_payment.png",
+    "bytes": 48616,
+    "sha256": "7469f4fffc5ebd5f925d4174c3ac00160bf193adfb9a4ff6a06a3f37fa31c2f4",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "A_online_receipt.png",
+    "bytes": 58678,
+    "sha256": "c4acbaaab72c6062503dd8c486c0d99b2b07443acdeea15ad973ed996b65b187",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "BB01_dashboard.png",
+    "bytes": 26600,
+    "sha256": "c73a9aab7ec3577e72e5b636fc86b1669a5e4e28313118143e6e1ffb5c8c3095",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "BB02_dashboard.png",
+    "bytes": 24368,
+    "sha256": "79a75d17ebdfed3e3c7cbf5355b1a717355515d3c494605eb76f89e64275ee44",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "BB03_dashboard.png",
+    "bytes": 46881,
+    "sha256": "5e402eb782a156115942cae14777e46f9cf9c28dd27ef1fe3abf2c115e89aa4a",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "BB04_invalid_login.png",
+    "bytes": 28464,
+    "sha256": "0eba7e7992b90954dd54e44f738a006a834cc73a468a06e9f99dadb3deaa93e7",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "BB07_search.png",
+    "bytes": 37664,
+    "sha256": "344253d6e8c9e93f258c71f6e90dad61160dec6d575424fc431a0461891d3601",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "BB08_barcode.png",
+    "bytes": 38036,
+    "sha256": "debed30e958e7c0e3dc570fd07868d7665b352705d4c51b72e88ce6366f7787e",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "blocker.png",
+    "bytes": 110807,
+    "sha256": "17e456ac351ef25d383b715c4a9e65264dcc8dcad9b6e337cb1532d1bf83c457",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "B_offline_1_payment.png",
+    "bytes": 49101,
+    "sha256": "041d9d0a1e5ffdae136c379d36ea7fbd5b292b9ca476d660156cd6e571bc4cc9",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "B_offline_1_receipt.png",
+    "bytes": 70864,
+    "sha256": "d5b7336c8de14538f249c48f149c345675f96ef9a565eba26eecc626bbbb2064",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "B_offline_indicator.png",
+    "bytes": 111051,
+    "sha256": "58db84295b37f0157ffef7d7d19bc286fe2fff0a53db11be53514dc3c49b9aec",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "B_reconnected.png",
+    "bytes": 110447,
+    "sha256": "095a2b8c8c302fb785dfa5e261e5dcace3be7b28647ee91d76e092963d4a0f1c",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_offline_1_payment.png",
+    "bytes": 49144,
+    "sha256": "07446b7ddadca09bd7b8a255bce60139ac0722a1b949aedd533436b9f344bf80",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_offline_1_receipt.png",
+    "bytes": 70936,
+    "sha256": "0af4e143c9af5c7bcc6335f29f9dbe2e394108ed1eaa710521beb2cd1f1530dd",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_offline_2_payment.png",
+    "bytes": 50063,
+    "sha256": "794754ce8b36a6229efe6f361d60421124a4549354dde50e63578bab71f698fa",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_offline_2_receipt.png",
+    "bytes": 61854,
+    "sha256": "c605e5bebcc6c74a2f8b83c572b45cbed4854c2229cd49a24b0b2e52dff0df41",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_offline_3_payment.png",
+    "bytes": 49092,
+    "sha256": "67e9d15da87db5f45874115b5097eff94a5f2e98347e7e3661498e55facbd6a1",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_offline_3_receipt.png",
+    "bytes": 61784,
+    "sha256": "2da5012597fd48244f7500c07684264b31a3fed15af7ecae04427e5f17ecade0",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_offline_4_payment.png",
+    "bytes": 49951,
+    "sha256": "bef6d97becb2738b4e0e87ef7514a8dc335620dc9e2dab036729e866d7789eca",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_offline_4_receipt.png",
+    "bytes": 61880,
+    "sha256": "79b9dbc12693e86b680f4037233bdf0901369ec77047360ec4fbbb2fbc5ebf7d",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_offline_5_payment.png",
+    "bytes": 48971,
+    "sha256": "67692262d234e9b127aaad41ca16be04abb3da707acab993a1f57b54ab0dfe95",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_offline_5_receipt.png",
+    "bytes": 61981,
+    "sha256": "b8815bc6bf8650a9a85d56937e3d5e38560e2ddc882c798011eec8d8e99385d9",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_offline_indicator.png",
+    "bytes": 111146,
+    "sha256": "4ab2cd982019432967c503dd7f84613b30acd3cb49fe24f03f4ca7d3b9d23a3e",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "C_reconnected.png",
+    "bytes": 110505,
+    "sha256": "a1812ed32dfb9d69114cb86ac2ff36a6665fe97a741ead230944ee5264d41d6e",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_offline_1_payment.png",
+    "bytes": 48471,
+    "sha256": "76ca8bb34fc09ffa65dc098116e4b49c515cf0bfcdb499073b777014d39000d7",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_offline_1_receipt.png",
+    "bytes": 71194,
+    "sha256": "80f1999c49ba642d92c5be9b75ec0dac8b32d19bbab6cf8e524ca836ae40c6b9",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_offline_2_payment.png",
+    "bytes": 48564,
+    "sha256": "4c1ec94ef7b3a5ba760468cdb8cc388d065eda5929cdfa8b4f5ff2272929c361",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_offline_2_receipt.png",
+    "bytes": 61902,
+    "sha256": "b242c0d55fb2cfd8a8d7e7196de69fa42baf45a03fc541129a7d44fda0f56001",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_offline_3_payment.png",
+    "bytes": 48082,
+    "sha256": "8683ecd2d7841669f6026b66557c18322db59f6dfad77254900127341592b5fe",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_offline_3_receipt.png",
+    "bytes": 61862,
+    "sha256": "1ab4b0331c3417f46300ba5da52dbda13d687f26ee431f4d6a0fa64fe4b60c4b",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_offline_4_payment.png",
+    "bytes": 47800,
+    "sha256": "bf346b671e30e9464091ba4618246233d3fdb1826f3ab846c63343321e70721e",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_offline_4_receipt.png",
+    "bytes": 61773,
+    "sha256": "e2a9139a53a16fa7139196cedec9f6564ba1cfe487533ba338969d230a74f759",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_offline_5_payment.png",
+    "bytes": 48442,
+    "sha256": "b98348a81a16a1823c1735b62ac866f468ca0d11c1140dadd9211211f54c046a",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_offline_5_receipt.png",
+    "bytes": 62088,
+    "sha256": "7bd6b9ed838e63cf3ffd64aafa71e2f0d387d9edbdb7e998c6f015d5009fd4c2",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_online_kasir2_payment.png",
+    "bytes": 48603,
+    "sha256": "9c0c169744ce5f20915e329982169dd16db23ad9415f75ea968c55e9c581659c",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "D_online_kasir2_receipt.png",
+    "bytes": 58537,
+    "sha256": "fc1f199aa4e0bbc73f65a83be10b3436c9848f0458f21e2e3370603c20e3a696",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "E_retry_payment.png",
+    "bytes": 49019,
+    "sha256": "768e87317d717e4eab7d0091b2e620f3a53ed4cbde6457f3c585e6f8c14b9902",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  },
+  {
+    "file": "E_retry_receipt.png",
+    "bytes": 71168,
+    "sha256": "0bd6fddd61d60599bd125261dd0ffec3fcff56d7551dc57a407cbc25f22ac0bf",
+    "database": "kopma_paper19_v1_test",
+    "method": "Playwright screenshot tanpa edit",
+    "note": "Capture waktu audit; lihat raw screenshot_pages untuk identitas halaman. Run1 folder mempertahankan bukti awal."
+  }
+]

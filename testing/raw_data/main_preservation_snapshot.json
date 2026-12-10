@@ -1,0 +1,144 @@
+{
+  "database": "kopma_paper19_v1",
+  "time": "2026-11-26T09:40:29.452389",
+  "orders": [
+    {
+      "id": 7,
+      "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+      "pos_reference": "261-1-000001",
+      "state": "paid",
+      "amount_total": 6000.0,
+      "payment_ids": [
+        7
+      ],
+      "picking_ids": [
+        7
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "id": 7,
+      "pos_order_id": [
+        7,
+        "Kasir 1 - KOPMA Padang Bulan - 000001"
+      ],
+      "amount": 6000.0,
+      "payment_method_id": [
+        1,
+        "Tunai Kasir 1"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "id": 17,
+      "product_id": [
+        6,
+        "[KPM-005] Biskuit"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        7,
+        "WH/POS/00007"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": 2,
+      "default_code": "KPM-001",
+      "name": "Air Mineral 600 ml",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0001",
+      "is_storable": true
+    },
+    {
+      "id": 3,
+      "default_code": "KPM-002",
+      "name": "Teh Kemasan",
+      "qty_available": 25.0,
+      "barcode": "KPMTEST0002",
+      "is_storable": true
+    },
+    {
+      "id": 4,
+      "default_code": "KPM-003",
+      "name": "Susu Kotak",
+      "qty_available": 20.0,
+      "barcode": "KPMTEST0003",
+      "is_storable": true
+    },
+    {
+      "id": 5,
+      "default_code": "KPM-004",
+      "name": "Mi Instan",
+      "qty_available": 40.0,
+      "barcode": "KPMTEST0004",
+      "is_storable": true
+    },
+    {
+      "id": 6,
+      "default_code": "KPM-005",
+      "name": "Biskuit",
+      "qty_available": 19.0,
+      "barcode": "KPMTEST0005",
+      "is_storable": true
+    },
+    {
+      "id": 7,
+      "default_code": "KPM-006",
+      "name": "Roti Kemasan",
+      "qty_available": 15.0,
+      "barcode": "KPMTEST0006",
+      "is_storable": true
+    },
+    {
+      "id": 8,
+      "default_code": "KPM-007",
+      "name": "Pulpen",
+      "qty_available": 25.0,
+      "barcode": "KPMTEST0007",
+      "is_storable": true
+    },
+    {
+      "id": 9,
+      "default_code": "KPM-008",
+      "name": "Buku Tulis",
+      "qty_available": 20.0,
+      "barcode": "KPMTEST0008",
+      "is_storable": true
+    },
+    {
+      "id": 10,
+      "default_code": "KPM-009",
+      "name": "Produk Uji Konflik - Stok 3",
+      "qty_available": 3.0,
+      "barcode": "KPMTEST0009",
+      "is_storable": true
+    },
+    {
+      "id": 11,
+      "default_code": "KPM-010",
+      "name": "Produk Uji Sinkronisasi",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0010",
+      "is_storable": true
+    }
+  ],
+  "sessions": [
+    {
+      "id": 6,
+      "config_id": [
+        1,
+        "Kasir 1 - KOPMA Padang Bulan"
+      ],
+      "state": "opened",
+      "start_at": "2026-11-25 12:33:57",
+      "stop_at": false,
+      "move_id": false
+    }
+  ],
+  "version": "19.0-20260908"
+}

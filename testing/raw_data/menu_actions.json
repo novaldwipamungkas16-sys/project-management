@@ -1,0 +1,227 @@
+[
+  {
+    "menu": "Pengaturan/User & Perusahaan/Pengguna",
+    "action_id": 70,
+    "model": "res.users"
+  },
+  {
+    "menu": "Pengaturan/Teknis/Antamuka Pengguna/Item Menu",
+    "action_id": 30,
+    "model": "ir.ui.menu"
+  },
+  {
+    "menu": "Pengaturan/Teknis/Antamuka Pengguna/Onboardings",
+    "action_id": 88,
+    "model": "onboarding.onboarding"
+  },
+  {
+    "menu": "Pengaturan/Teknis/Antamuka Pengguna/Onboardings Steps",
+    "action_id": 89,
+    "model": "onboarding.onboarding.step"
+  },
+  {
+    "menu": "Keuangan/Laporan/Manajemen/Analisis Faktur",
+    "action_id": 281,
+    "model": "account.invoice.report"
+  },
+  {
+    "menu": "Persediaan/Produk/Produk",
+    "action_id": 379,
+    "model": "product.template"
+  },
+  {
+    "menu": "Kasir / Penjualan/Konfigurasi/Produk/Kategori Produk POS",
+    "action_id": 425,
+    "model": "pos.category"
+  },
+  {
+    "menu": "Pengaturan/Teknis/Antamuka Pengguna/Tampilan",
+    "action_id": 31,
+    "model": "ir.ui.view"
+  },
+  {
+    "menu": "Pengaturan/Teknis/Laporan/Format Kertas",
+    "action_id": 76,
+    "model": "report.paperformat"
+  },
+  {
+    "menu": "Persediaan/Konfigurasi/Produk/Kategori",
+    "action_id": 178,
+    "model": "product.category"
+  },
+  {
+    "menu": "Persediaan/Produk/Varian Produk",
+    "action_id": 380,
+    "model": "product.product"
+  },
+  {
+    "menu": "Kasir / Penjualan/Order/Order",
+    "action_id": 417,
+    "model": "pos.order"
+  },
+  {
+    "menu": "Kasir / Penjualan/Konfigurasi/Produk/Atribut",
+    "action_id": 177,
+    "model": "product.attribute"
+  },
+  {
+    "menu": "Kasir / Penjualan/Order/Sesi",
+    "action_id": 437,
+    "model": "pos.session"
+  },
+  {
+    "menu": "Pengaturan/Teknis/Antamuka Pengguna/Tampilan yang Dikustomisasi",
+    "action_id": 33,
+    "model": "ir.ui.view.custom"
+  },
+  {
+    "menu": "Pengaturan/Teknis/Laporan/Laporan",
+    "action_id": 77,
+    "model": "ir.actions.report"
+  },
+  {
+    "menu": "Kasir / Penjualan/Order/Pembayaran",
+    "action_id": 433,
+    "model": "pos.payment"
+  },
+  {
+    "menu": "Kasir / Penjualan/Laporan/Order",
+    "action_id": 440,
+    "model": "report.pos.order"
+  },
+  {
+    "menu": "Kasir / Penjualan/Konfigurasi/Produk/Tag Produk",
+    "action_id": 170,
+    "model": "product.tag"
+  },
+  {
+    "menu": "Persediaan/Konfigurasi/Produk/Atribut",
+    "action_id": 177,
+    "model": "product.attribute"
+  },
+  {
+    "menu": "Kasir / Penjualan/Laporan/Detail Penjualan",
+    "action_id": 441,
+    "model": "pos.details.wizard"
+  },
+  {
+    "menu": "Pengaturan/Teknis/Antamuka Pengguna/Penyaring yang ditentukan pengguna",
+    "action_id": 18,
+    "model": "ir.filters"
+  },
+  {
+    "menu": "Pengaturan/Teknis/Antamuka Pengguna/Tur",
+    "action_id": 97,
+    "model": "web_tour.tour"
+  },
+  {
+    "menu": "Persediaan/Konfigurasi/Produk/Unit & Pemaketan",
+    "action_id": 78,
+    "model": "uom.uom"
+  },
+  {
+    "menu": "Persediaan/Laporan/Stok",
+    "action_id": 378,
+    "model": "product.product"
+  },
+  {
+    "menu": "Kasir / Penjualan/Laporan/Laporan Sesi",
+    "action_id": 411,
+    "model": "pos.daily.sales.reports.wizard"
+  },
+  {
+    "menu": "Kasir / Penjualan/Produk/Produk",
+    "action_id": 426,
+    "model": "product.template"
+  },
+  {
+    "menu": "Persediaan/Konfigurasi/Manajemen Gudang/Kategori Storage",
+    "action_id": 389,
+    "model": "stock.storage.category"
+  },
+  {
+    "menu": "Pengaturan/Teknis/Action/Laporan",
+    "action_id": 7,
+    "model": "ir.actions.report"
+  },
+  {
+    "menu": "Keuangan/Laporan/Manajemen/Laporan Analitik",
+    "action_id": 279,
+    "model": "account.analytic.line"
+  },
+  {
+    "menu": "Kasir / Penjualan/Produk/Varian Produk",
+    "action_id": 427,
+    "model": "product.product"
+  },
+  {
+    "menu": "Proyek/Laporan/Analisis Tugas",
+    "action_id": 494,
+    "model": "report.project.task.user"
+  },
+  {
+    "menu": "Kasir / Penjualan/Produk/Pilihan Combo",
+    "action_id": 179,
+    "model": "product.combo"
+  },
+  {
+    "menu": "Kasir / Penjualan/Produk/Daftar Harga",
+    "action_id": 180,
+    "model": "product.pricelist"
+  },
+  {
+    "menu": "Keuangan/Konfigurasi/Penagihan/Kategori Produk",
+    "action_id": 178,
+    "model": "product.category"
+  },
+  {
+    "menu": "Persediaan/Konfigurasi/Produk/Tatanama Barcode",
+    "action_id": 85,
+    "model": "barcode.nomenclature"
+  },
+  {
+    "menu": "Proyek/Laporan/Rating Pelanggan",
+    "action_id": 454,
+    "model": "rating.rating"
+  },
+  {
+    "menu": "Persediaan/Operasi/Penyesuaian/Pembuangan",
+    "action_id": 336,
+    "model": "stock.scrap"
+  },
+  {
+    "menu": "Keuangan/Pelanggan/Produk",
+    "action_id": 277,
+    "model": "product.template"
+  },
+  {
+    "menu": "Keuangan/Vendor/Produk",
+    "action_id": 278,
+    "model": "product.template"
+  },
+  {
+    "menu": "Kasir / Penjualan/Order/Pelanggan",
+    "action_id": 288,
+    "model": "res.partner"
+  },
+  {
+    "menu": "Persediaan/Produk/Nomor Seri / Lot",
+    "action_id": 334,
+    "model": "stock.lot"
+  },
+  {
+    "menu": "Persediaan/Produk/Kemasan",
+    "action_id": 394,
+    "model": "stock.package"
+  },
+  {
+    "menu": "Persediaan/Laporan/Riwayat Pergerakan",
+    "action_id": 345,
+    "model": "stock.move.line"
+  },
+  {
+    "menu": "Persediaan/Laporan/Analisis Pergerakan",
+    "action_id": 346,
+    "model": "stock.move"
+  }
+]

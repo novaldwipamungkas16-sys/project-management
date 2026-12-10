@@ -1,0 +1,15 @@
+{
+  "paper_sha256_end": "291eb86e9d86f5c736c393a320e63145aa8a1b1fe5a38c27ab9f6c7ca5070b47",
+  "paper_not_edited_by_audit": true,
+  "archive_members": 2054,
+  "main_orders": 1,
+  "main_products": 10,
+  "blackbox_count": 27,
+  "counts": {
+    "PASS": 18,
+    "FAIL": 1,
+    "PARTIAL": 8,
+    "BLOCKED": 0,
+    "NOT TESTED": 0
+  }
+}

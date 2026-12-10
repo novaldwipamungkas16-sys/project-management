@@ -1,0 +1,1151 @@
+{
+  "timestamp": "2026-11-26T09:14:03.689914",
+  "database": "kopma_paper19_v1_test",
+  "tests": [
+    {
+      "id": "ACL_CONFIG",
+      "feature": "Kasir tidak boleh konfigurasi POS",
+      "status": "FAIL",
+      "actual": ""
+    },
+    {
+      "id": "ACL_USERS",
+      "feature": "Kasir tidak boleh membuat pengguna",
+      "status": "PASS",
+      "actual": true
+    },
+    {
+      "id": "ACL_STOCK",
+      "feature": "Kasir tidak boleh mengubah stock.quant",
+      "status": "PASS",
+      "actual": true
+    },
+    {
+      "id": "ROLE_GUDANG",
+      "feature": "Gudang boleh penyesuaian stok",
+      "status": "PASS",
+      "actual": true
+    },
+    {
+      "id": "BB18",
+      "feature": "Penerimaan barang ORM staf gudang",
+      "status": "FAIL",
+      "actual": "Invalid field 'name' in 'stock.move'"
+    },
+    {
+      "id": "BB19",
+      "feature": "Stock opname digital ORM staf gudang",
+      "status": "PASS",
+      "actual": {
+        "quant": 64,
+        "before": 30.0,
+        "after": 31.0,
+        "scope": "opname digital simulasi; bukan stok fisik"
+      }
+    },
+    {
+      "id": "BB25",
+      "feature": "Penutupan sesi ORM administrator",
+      "status": "PASS",
+      "actual": {
+        "session": 7,
+        "state": "closed",
+        "journal": 3,
+        "journal_state": "posted",
+        "actor": "administrator; kasir belum diuji"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "id": 24,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000013",
+      "uuid": "9dd15a79-2d18-4fb6-a0c9-f9a10d5d4c86",
+      "pos_reference": "269-1-000013",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        24
+      ],
+      "picking_ids": [
+        24
+      ]
+    },
+    {
+      "id": 18,
+      "name": "KOPMA \u2014 Kasir 2 - 000001",
+      "uuid": "5e5e58e3-7dfc-4fa0-aa3b-f5e5c8ceb863",
+      "pos_reference": "266-2-000001",
+      "state": "done",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        18
+      ],
+      "picking_ids": [
+        18
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000012",
+      "uuid": "0c1cb524-19f8-469b-868a-3d0786c6023f",
+      "pos_reference": "269-1-000012",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        23
+      ],
+      "picking_ids": [
+        23
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000011",
+      "uuid": "4837ccfe-3638-451e-bba0-d8ace9ac827b",
+      "pos_reference": "269-1-000011",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        22
+      ],
+      "picking_ids": [
+        22
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000010",
+      "uuid": "04d90cec-c09f-42f0-84a3-1557f5826e46",
+      "pos_reference": "269-1-000010",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        21
+      ],
+      "picking_ids": [
+        21
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000009",
+      "uuid": "7701e1ae-5c66-4b67-84b3-9d9ac019dd4a",
+      "pos_reference": "269-1-000009",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        20
+      ],
+      "picking_ids": [
+        20
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000008",
+      "uuid": "0be31ee9-5543-4d4d-998d-eb5eb4e19ed7",
+      "pos_reference": "269-1-000008",
+      "state": "paid",
+      "amount_total": 10000.0,
+      "payment_ids": [
+        19
+      ],
+      "picking_ids": [
+        19
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000007",
+      "uuid": "f05b9817-0af6-4d95-8405-1b6a70f00b29",
+      "pos_reference": "269-1-000007",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        17
+      ],
+      "picking_ids": [
+        17
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000006",
+      "uuid": "ba63375b-dccc-4399-abe2-0bb59d2245d0",
+      "pos_reference": "269-1-000006",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        16
+      ],
+      "picking_ids": [
+        16
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000005",
+      "uuid": "c25bed23-ac02-4eec-83c5-c927e07c495e",
+      "pos_reference": "269-1-000005",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        15
+      ],
+      "picking_ids": [
+        15
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000004",
+      "uuid": "3fe1220d-7c8e-41da-b820-1b015bf701f1",
+      "pos_reference": "269-1-000004",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        14
+      ],
+      "picking_ids": [
+        14
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000003",
+      "uuid": "ca1f2952-239d-48af-9c87-1102ea69bf15",
+      "pos_reference": "269-1-000003",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        13
+      ],
+      "picking_ids": [
+        13
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000002",
+      "uuid": "3df70808-9688-44dc-8f72-1a7035944822",
+      "pos_reference": "269-1-000002",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        12
+      ],
+      "picking_ids": [
+        12
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000001",
+      "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+      "pos_reference": "269-1-000001",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        11
+      ],
+      "picking_ids": [
+        11
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000001",
+      "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+      "pos_reference": "268-1-000001",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        10
+      ],
+      "picking_ids": [
+        10
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000001",
+      "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+      "pos_reference": "267-1-000001",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        9
+      ],
+      "picking_ids": [
+        9
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000001",
+      "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+      "pos_reference": "266-1-000001",
+      "state": "paid",
+      "amount_total": 2000.0,
+      "payment_ids": [
+        8
+      ],
+      "picking_ids": [
+        8
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Kasir 1 - KOPMA Padang Bulan - 000001",
+      "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+      "pos_reference": "261-1-000001",
+      "state": "paid",
+      "amount_total": 6000.0,
+      "payment_ids": [
+        7
+      ],
+      "picking_ids": [
+        7
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "id": 17,
+      "product_id": [
+        6,
+        "[KPM-005] Biskuit"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        7,
+        "WH/POS/00007"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 38,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        8,
+        "WH/POS/00008"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 39,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        9,
+        "WH/POS/00009"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 40,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        10,
+        "WH/POS/00010"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 41,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        11,
+        "WH/POS/00011"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 42,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        12,
+        "WH/POS/00012"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 43,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        13,
+        "WH/POS/00013"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 44,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        14,
+        "WH/POS/00014"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 45,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        15,
+        "WH/POS/00015"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 46,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        16,
+        "WH/POS/00016"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 47,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        17,
+        "WH/POS/00017"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 48,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        18,
+        "WH/POS/00018"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 49,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        19,
+        "WH/POS/00019"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 50,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        20,
+        "WH/POS/00020"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 51,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        21,
+        "WH/POS/00021"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 52,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        22,
+        "WH/POS/00022"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 53,
+      "product_id": [
+        10,
+        "[KPM-009] Produk Uji Konflik - Stok 3"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        23,
+        "WH/POS/00023"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    },
+    {
+      "id": 54,
+      "product_id": [
+        11,
+        "[KPM-010] Produk Uji Sinkronisasi"
+      ],
+      "quantity": 1.0,
+      "state": "done",
+      "picking_id": [
+        24,
+        "WH/POS/00024"
+      ],
+      "location_id": [
+        5,
+        "KPM/Stock"
+      ],
+      "location_dest_id": [
+        2,
+        "Customers"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": 2,
+      "name": "Air Mineral 600 ml",
+      "default_code": "KPM-001",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0001",
+      "categ_id": false,
+      "pos_categ_ids": [
+        1
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 3,
+      "name": "Teh Kemasan",
+      "default_code": "KPM-002",
+      "qty_available": 25.0,
+      "barcode": "KPMTEST0002",
+      "categ_id": false,
+      "pos_categ_ids": [
+        1
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 4,
+      "name": "Susu Kotak",
+      "default_code": "KPM-003",
+      "qty_available": 20.0,
+      "barcode": "KPMTEST0003",
+      "categ_id": false,
+      "pos_categ_ids": [
+        1
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 5,
+      "name": "Mi Instan",
+      "default_code": "KPM-004",
+      "qty_available": 40.0,
+      "barcode": "KPMTEST0004",
+      "categ_id": false,
+      "pos_categ_ids": [
+        2
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 6,
+      "name": "Biskuit",
+      "default_code": "KPM-005",
+      "qty_available": 19.0,
+      "barcode": "KPMTEST0005",
+      "categ_id": false,
+      "pos_categ_ids": [
+        2
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 7,
+      "name": "Roti Kemasan",
+      "default_code": "KPM-006",
+      "qty_available": 15.0,
+      "barcode": "KPMTEST0006",
+      "categ_id": false,
+      "pos_categ_ids": [
+        2
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 8,
+      "name": "Pulpen",
+      "default_code": "KPM-007",
+      "qty_available": 25.0,
+      "barcode": "KPMTEST0007",
+      "categ_id": false,
+      "pos_categ_ids": [
+        3
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 9,
+      "name": "Buku Tulis",
+      "default_code": "KPM-008",
+      "qty_available": 20.0,
+      "barcode": "KPMTEST0008",
+      "categ_id": false,
+      "pos_categ_ids": [
+        3
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 10,
+      "name": "Produk Uji Konflik - Stok 3",
+      "default_code": "KPM-009",
+      "qty_available": -3.0,
+      "barcode": "KPMTEST0009",
+      "categ_id": false,
+      "pos_categ_ids": [
+        4
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 11,
+      "name": "Produk Uji Sinkronisasi",
+      "default_code": "KPM-010",
+      "qty_available": 19.0,
+      "barcode": "KPMTEST0010",
+      "categ_id": false,
+      "pos_categ_ids": [
+        4
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 12,
+      "name": "Keripik Singkong",
+      "default_code": "KPM-011",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0011",
+      "categ_id": [
+        5,
+        "Makanan ringan"
+      ],
+      "pos_categ_ids": [
+        5
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 13,
+      "name": "Wafer Cokelat",
+      "default_code": "KPM-012",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0012",
+      "categ_id": [
+        5,
+        "Makanan ringan"
+      ],
+      "pos_categ_ids": [
+        5
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 14,
+      "name": "Kacang Panggang",
+      "default_code": "KPM-013",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0013",
+      "categ_id": [
+        5,
+        "Makanan ringan"
+      ],
+      "pos_categ_ids": [
+        5
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 15,
+      "name": "Permen Mint",
+      "default_code": "KPM-014",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0014",
+      "categ_id": [
+        5,
+        "Makanan ringan"
+      ],
+      "pos_categ_ids": [
+        5
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 16,
+      "name": "Kopi Botol",
+      "default_code": "KPM-015",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0015",
+      "categ_id": [
+        6,
+        "Minuman"
+      ],
+      "pos_categ_ids": [
+        1
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 17,
+      "name": "Jus Jeruk Kotak",
+      "default_code": "KPM-016",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0016",
+      "categ_id": [
+        6,
+        "Minuman"
+      ],
+      "pos_categ_ids": [
+        1
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 18,
+      "name": "Minuman Isotonik",
+      "default_code": "KPM-017",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0017",
+      "categ_id": [
+        6,
+        "Minuman"
+      ],
+      "pos_categ_ids": [
+        1
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 19,
+      "name": "Bubur Instan",
+      "default_code": "KPM-018",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0018",
+      "categ_id": [
+        7,
+        "Makanan instan"
+      ],
+      "pos_categ_ids": [
+        6
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 20,
+      "name": "Mi Gelas",
+      "default_code": "KPM-019",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0019",
+      "categ_id": [
+        7,
+        "Makanan instan"
+      ],
+      "pos_categ_ids": [
+        6
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 21,
+      "name": "Sup Instan",
+      "default_code": "KPM-020",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0020",
+      "categ_id": [
+        7,
+        "Makanan instan"
+      ],
+      "pos_categ_ids": [
+        6
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 22,
+      "name": "Pensil HB",
+      "default_code": "KPM-021",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0021",
+      "categ_id": [
+        8,
+        "Alat tulis"
+      ],
+      "pos_categ_ids": [
+        7
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 23,
+      "name": "Penghapus",
+      "default_code": "KPM-022",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0022",
+      "categ_id": [
+        8,
+        "Alat tulis"
+      ],
+      "pos_categ_ids": [
+        7
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 24,
+      "name": "Penggaris 30 cm",
+      "default_code": "KPM-023",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0023",
+      "categ_id": [
+        8,
+        "Alat tulis"
+      ],
+      "pos_categ_ids": [
+        7
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 25,
+      "name": "Tisu Saku",
+      "default_code": "KPM-024",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0024",
+      "categ_id": [
+        9,
+        "Kebutuhan sehari-hari"
+      ],
+      "pos_categ_ids": [
+        8
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 26,
+      "name": "Masker Satuan",
+      "default_code": "KPM-025",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0025",
+      "categ_id": [
+        9,
+        "Kebutuhan sehari-hari"
+      ],
+      "pos_categ_ids": [
+        8
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 27,
+      "name": "Baterai AA Paket",
+      "default_code": "KPM-026",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0026",
+      "categ_id": [
+        9,
+        "Kebutuhan sehari-hari"
+      ],
+      "pos_categ_ids": [
+        8
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 28,
+      "name": "Sabun Mandi",
+      "default_code": "KPM-027",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0027",
+      "categ_id": [
+        10,
+        "Produk kebersihan"
+      ],
+      "pos_categ_ids": [
+        9
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 29,
+      "name": "Pasta Gigi Mini",
+      "default_code": "KPM-028",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0028",
+      "categ_id": [
+        10,
+        "Produk kebersihan"
+      ],
+      "pos_categ_ids": [
+        9
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 30,
+      "name": "Sampo Sachet Paket",
+      "default_code": "KPM-029",
+      "qty_available": 30.0,
+      "barcode": "KPMTEST0029",
+      "categ_id": [
+        10,
+        "Produk kebersihan"
+      ],
+      "pos_categ_ids": [
+        9
+      ],
+      "is_storable": true
+    },
+    {
+      "id": 31,
+      "name": "Sabun Cuci Piring",
+      "default_code": "KPM-030",
+      "qty_available": 31.0,
+      "barcode": "KPMTEST0030",
+      "categ_id": [
+        10,
+        "Produk kebersihan"
+      ],
+      "pos_categ_ids": [
+        9
+      ],
+      "is_storable": true
+    }
+  ],
+  "groups": {
+    "audit_kasir1": [
+      "User",
+      "Role / User",
+      "Multi Currencies",
+      "Technical Features",
+      "Basic Pricelists"
+    ],
+    "audit_gudang": [
+      "User",
+      "Role / User",
+      "Multi Currencies",
+      "Technical Features",
+      "Basic Pricelists"
+    ],
+    "audit_admin": [
+      "Administrator",
+      "Role / User",
+      "Multi Currencies",
+      "Technical Features",
+      "Basic Pricelists",
+      "User",
+      "User",
+      "Administrator",
+      "Role / Administrator",
+      "Access Rights",
+      "Bypass HTML Field Sanitize",
+      "Allowed",
+      "Creation",
+      "Technical Documentation",
+      "Canned Response Administrator",
+      "Mail Template Editor",
+      "Create",
+      "Validate bank account"
+    ]
+  }
+}

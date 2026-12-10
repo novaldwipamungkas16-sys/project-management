@@ -1,0 +1,1971 @@
+[
+  {
+    "scenario": "A",
+    "initial": 27.0,
+    "final": 26.0,
+    "orders_before": [
+      {
+        "id": 10,
+        "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+        "pos_reference": "268-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          10
+        ],
+        "payment_ids": [
+          10
+        ],
+        "picking_ids": [
+          10
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+        "pos_reference": "267-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          9
+        ],
+        "payment_ids": [
+          9
+        ],
+        "picking_ids": [
+          9
+        ]
+      },
+      {
+        "id": 8,
+        "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+        "pos_reference": "266-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          8
+        ],
+        "payment_ids": [
+          8
+        ],
+        "picking_ids": [
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+        "pos_reference": "261-1-000001",
+        "state": "paid",
+        "amount_total": 6000.0,
+        "lines": [
+          7
+        ],
+        "payment_ids": [
+          7
+        ],
+        "picking_ids": [
+          7
+        ]
+      }
+    ],
+    "orders_after": [
+      {
+        "id": 11,
+        "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+        "pos_reference": "269-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          11
+        ],
+        "payment_ids": [
+          11
+        ],
+        "picking_ids": [
+          11
+        ]
+      },
+      {
+        "id": 10,
+        "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+        "pos_reference": "268-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          10
+        ],
+        "payment_ids": [
+          10
+        ],
+        "picking_ids": [
+          10
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+        "pos_reference": "267-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          9
+        ],
+        "payment_ids": [
+          9
+        ],
+        "picking_ids": [
+          9
+        ]
+      },
+      {
+        "id": 8,
+        "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+        "pos_reference": "266-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          8
+        ],
+        "payment_ids": [
+          8
+        ],
+        "picking_ids": [
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+        "pos_reference": "261-1-000001",
+        "state": "paid",
+        "amount_total": 6000.0,
+        "lines": [
+          7
+        ],
+        "payment_ids": [
+          7
+        ],
+        "picking_ids": [
+          7
+        ]
+      }
+    ],
+    "receipt": "Daftar\nOrder\nPembayaran Berhasil\nRp 2.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000001\n26/11/2026, 16.11\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Sinkronisasi\n\nRp 2.000,00\nRp 2.000,00 / Unit\nTotal\nRp 2.000,00\nTunai Kasir 1\nRp 2.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: 8fx5g\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo",
+    "status": "PASS"
+  },
+  {
+    "scenario": "B",
+    "network_blocked": true,
+    "created_offline": 1,
+    "initial": 26.0,
+    "final": 25.0,
+    "duration_seconds": 0.7986287999956403,
+    "orders_before": [
+      {
+        "id": 11,
+        "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+        "pos_reference": "269-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          11
+        ],
+        "payment_ids": [
+          11
+        ],
+        "picking_ids": [
+          11
+        ]
+      },
+      {
+        "id": 10,
+        "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+        "pos_reference": "268-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          10
+        ],
+        "payment_ids": [
+          10
+        ],
+        "picking_ids": [
+          10
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+        "pos_reference": "267-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          9
+        ],
+        "payment_ids": [
+          9
+        ],
+        "picking_ids": [
+          9
+        ]
+      },
+      {
+        "id": 8,
+        "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+        "pos_reference": "266-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          8
+        ],
+        "payment_ids": [
+          8
+        ],
+        "picking_ids": [
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+        "pos_reference": "261-1-000001",
+        "state": "paid",
+        "amount_total": 6000.0,
+        "lines": [
+          7
+        ],
+        "payment_ids": [
+          7
+        ],
+        "picking_ids": [
+          7
+        ]
+      }
+    ],
+    "orders_after": [
+      {
+        "id": 12,
+        "uuid": "3df70808-9688-44dc-8f72-1a7035944822",
+        "pos_reference": "269-1-000002",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          12
+        ],
+        "payment_ids": [
+          12
+        ],
+        "picking_ids": [
+          12
+        ]
+      },
+      {
+        "id": 11,
+        "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+        "pos_reference": "269-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          11
+        ],
+        "payment_ids": [
+          11
+        ],
+        "picking_ids": [
+          11
+        ]
+      },
+      {
+        "id": 10,
+        "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+        "pos_reference": "268-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          10
+        ],
+        "payment_ids": [
+          10
+        ],
+        "picking_ids": [
+          10
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+        "pos_reference": "267-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          9
+        ],
+        "payment_ids": [
+          9
+        ],
+        "picking_ids": [
+          9
+        ]
+      },
+      {
+        "id": 8,
+        "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+        "pos_reference": "266-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          8
+        ],
+        "payment_ids": [
+          8
+        ],
+        "picking_ids": [
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+        "pos_reference": "261-1-000001",
+        "state": "paid",
+        "amount_total": 6000.0,
+        "lines": [
+          7
+        ],
+        "payment_ids": [
+          7
+        ],
+        "picking_ids": [
+          7
+        ]
+      }
+    ],
+    "receipts": [
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 2.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000002\n26/11/2026, 16.11\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Sinkronisasi\n\nRp 2.000,00\nRp 2.000,00 / Unit\nTotal\nRp 2.000,00\nTunai Kasir 1\nRp 2.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: mwzls\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo\nKoneksi Hilang\n\nSampai koneksi dipulihkan kembali, Odoo POS akan beroperasi dengan fungsionalitas terbatas.\n\nMelanjutkan dengan fungsionalitas terbatas"
+    ],
+    "status": "PASS"
+  },
+  {
+    "scenario": "C",
+    "network_blocked": true,
+    "created_offline": 5,
+    "initial": 25.0,
+    "final": 20.0,
+    "duration_seconds": 4.116599400003906,
+    "orders_before": [
+      {
+        "id": 12,
+        "uuid": "3df70808-9688-44dc-8f72-1a7035944822",
+        "pos_reference": "269-1-000002",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          12
+        ],
+        "payment_ids": [
+          12
+        ],
+        "picking_ids": [
+          12
+        ]
+      },
+      {
+        "id": 11,
+        "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+        "pos_reference": "269-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          11
+        ],
+        "payment_ids": [
+          11
+        ],
+        "picking_ids": [
+          11
+        ]
+      },
+      {
+        "id": 10,
+        "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+        "pos_reference": "268-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          10
+        ],
+        "payment_ids": [
+          10
+        ],
+        "picking_ids": [
+          10
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+        "pos_reference": "267-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          9
+        ],
+        "payment_ids": [
+          9
+        ],
+        "picking_ids": [
+          9
+        ]
+      },
+      {
+        "id": 8,
+        "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+        "pos_reference": "266-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          8
+        ],
+        "payment_ids": [
+          8
+        ],
+        "picking_ids": [
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+        "pos_reference": "261-1-000001",
+        "state": "paid",
+        "amount_total": 6000.0,
+        "lines": [
+          7
+        ],
+        "payment_ids": [
+          7
+        ],
+        "picking_ids": [
+          7
+        ]
+      }
+    ],
+    "orders_after": [
+      {
+        "id": 17,
+        "uuid": "f05b9817-0af6-4d95-8405-1b6a70f00b29",
+        "pos_reference": "269-1-000007",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          17
+        ],
+        "payment_ids": [
+          17
+        ],
+        "picking_ids": [
+          17
+        ]
+      },
+      {
+        "id": 16,
+        "uuid": "ba63375b-dccc-4399-abe2-0bb59d2245d0",
+        "pos_reference": "269-1-000006",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          16
+        ],
+        "payment_ids": [
+          16
+        ],
+        "picking_ids": [
+          16
+        ]
+      },
+      {
+        "id": 15,
+        "uuid": "c25bed23-ac02-4eec-83c5-c927e07c495e",
+        "pos_reference": "269-1-000005",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          15
+        ],
+        "payment_ids": [
+          15
+        ],
+        "picking_ids": [
+          15
+        ]
+      },
+      {
+        "id": 14,
+        "uuid": "3fe1220d-7c8e-41da-b820-1b015bf701f1",
+        "pos_reference": "269-1-000004",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          14
+        ],
+        "payment_ids": [
+          14
+        ],
+        "picking_ids": [
+          14
+        ]
+      },
+      {
+        "id": 13,
+        "uuid": "ca1f2952-239d-48af-9c87-1102ea69bf15",
+        "pos_reference": "269-1-000003",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          13
+        ],
+        "payment_ids": [
+          13
+        ],
+        "picking_ids": [
+          13
+        ]
+      },
+      {
+        "id": 12,
+        "uuid": "3df70808-9688-44dc-8f72-1a7035944822",
+        "pos_reference": "269-1-000002",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          12
+        ],
+        "payment_ids": [
+          12
+        ],
+        "picking_ids": [
+          12
+        ]
+      },
+      {
+        "id": 11,
+        "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+        "pos_reference": "269-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          11
+        ],
+        "payment_ids": [
+          11
+        ],
+        "picking_ids": [
+          11
+        ]
+      },
+      {
+        "id": 10,
+        "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+        "pos_reference": "268-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          10
+        ],
+        "payment_ids": [
+          10
+        ],
+        "picking_ids": [
+          10
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+        "pos_reference": "267-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          9
+        ],
+        "payment_ids": [
+          9
+        ],
+        "picking_ids": [
+          9
+        ]
+      },
+      {
+        "id": 8,
+        "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+        "pos_reference": "266-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          8
+        ],
+        "payment_ids": [
+          8
+        ],
+        "picking_ids": [
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+        "pos_reference": "261-1-000001",
+        "state": "paid",
+        "amount_total": 6000.0,
+        "lines": [
+          7
+        ],
+        "payment_ids": [
+          7
+        ],
+        "picking_ids": [
+          7
+        ]
+      }
+    ],
+    "receipts": [
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 2.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000003\n26/11/2026, 16.11\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Sinkronisasi\n\nRp 2.000,00\nRp 2.000,00 / Unit\nTotal\nRp 2.000,00\nTunai Kasir 1\nRp 2.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: 2hibm\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo\nKoneksi Hilang\n\nSampai koneksi dipulihkan kembali, Odoo POS akan beroperasi dengan fungsionalitas terbatas.\n\nMelanjutkan dengan fungsionalitas terbatas",
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 2.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000004\n26/11/2026, 16.11\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Sinkronisasi\n\nRp 2.000,00\nRp 2.000,00 / Unit\nTotal\nRp 2.000,00\nTunai Kasir 1\nRp 2.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: lp5hx\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo",
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 2.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000005\n26/11/2026, 16.11\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Sinkronisasi\n\nRp 2.000,00\nRp 2.000,00 / Unit\nTotal\nRp 2.000,00\nTunai Kasir 1\nRp 2.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: 9x2o0\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo",
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 2.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000006\n26/11/2026, 16.11\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Sinkronisasi\n\nRp 2.000,00\nRp 2.000,00 / Unit\nTotal\nRp 2.000,00\nTunai Kasir 1\nRp 2.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: e1yvc\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo",
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 2.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000007\n26/11/2026, 16.11\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Sinkronisasi\n\nRp 2.000,00\nRp 2.000,00 / Unit\nTotal\nRp 2.000,00\nTunai Kasir 1\nRp 2.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: rxi0l\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo"
+    ],
+    "status": "PASS"
+  },
+  {
+    "scenario": "D",
+    "initial": 3.0,
+    "offline_created": 5,
+    "online_created": 1,
+    "final": -3.0,
+    "duration_seconds": 3.3313190000044415,
+    "orders_before": [
+      {
+        "id": 17,
+        "uuid": "f05b9817-0af6-4d95-8405-1b6a70f00b29",
+        "pos_reference": "269-1-000007",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          17
+        ],
+        "payment_ids": [
+          17
+        ],
+        "picking_ids": [
+          17
+        ]
+      },
+      {
+        "id": 16,
+        "uuid": "ba63375b-dccc-4399-abe2-0bb59d2245d0",
+        "pos_reference": "269-1-000006",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          16
+        ],
+        "payment_ids": [
+          16
+        ],
+        "picking_ids": [
+          16
+        ]
+      },
+      {
+        "id": 15,
+        "uuid": "c25bed23-ac02-4eec-83c5-c927e07c495e",
+        "pos_reference": "269-1-000005",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          15
+        ],
+        "payment_ids": [
+          15
+        ],
+        "picking_ids": [
+          15
+        ]
+      },
+      {
+        "id": 14,
+        "uuid": "3fe1220d-7c8e-41da-b820-1b015bf701f1",
+        "pos_reference": "269-1-000004",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          14
+        ],
+        "payment_ids": [
+          14
+        ],
+        "picking_ids": [
+          14
+        ]
+      },
+      {
+        "id": 13,
+        "uuid": "ca1f2952-239d-48af-9c87-1102ea69bf15",
+        "pos_reference": "269-1-000003",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          13
+        ],
+        "payment_ids": [
+          13
+        ],
+        "picking_ids": [
+          13
+        ]
+      },
+      {
+        "id": 12,
+        "uuid": "3df70808-9688-44dc-8f72-1a7035944822",
+        "pos_reference": "269-1-000002",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          12
+        ],
+        "payment_ids": [
+          12
+        ],
+        "picking_ids": [
+          12
+        ]
+      },
+      {
+        "id": 11,
+        "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+        "pos_reference": "269-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          11
+        ],
+        "payment_ids": [
+          11
+        ],
+        "picking_ids": [
+          11
+        ]
+      },
+      {
+        "id": 10,
+        "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+        "pos_reference": "268-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          10
+        ],
+        "payment_ids": [
+          10
+        ],
+        "picking_ids": [
+          10
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+        "pos_reference": "267-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          9
+        ],
+        "payment_ids": [
+          9
+        ],
+        "picking_ids": [
+          9
+        ]
+      },
+      {
+        "id": 8,
+        "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+        "pos_reference": "266-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          8
+        ],
+        "payment_ids": [
+          8
+        ],
+        "picking_ids": [
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+        "pos_reference": "261-1-000001",
+        "state": "paid",
+        "amount_total": 6000.0,
+        "lines": [
+          7
+        ],
+        "payment_ids": [
+          7
+        ],
+        "picking_ids": [
+          7
+        ]
+      }
+    ],
+    "orders_after": [
+      {
+        "id": 18,
+        "uuid": "5e5e58e3-7dfc-4fa0-aa3b-f5e5c8ceb863",
+        "pos_reference": "266-2-000001",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          18
+        ],
+        "payment_ids": [
+          18
+        ],
+        "picking_ids": [
+          18
+        ]
+      },
+      {
+        "id": 23,
+        "uuid": "0c1cb524-19f8-469b-868a-3d0786c6023f",
+        "pos_reference": "269-1-000012",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          23
+        ],
+        "payment_ids": [
+          23
+        ],
+        "picking_ids": [
+          23
+        ]
+      },
+      {
+        "id": 22,
+        "uuid": "4837ccfe-3638-451e-bba0-d8ace9ac827b",
+        "pos_reference": "269-1-000011",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          22
+        ],
+        "payment_ids": [
+          22
+        ],
+        "picking_ids": [
+          22
+        ]
+      },
+      {
+        "id": 21,
+        "uuid": "04d90cec-c09f-42f0-84a3-1557f5826e46",
+        "pos_reference": "269-1-000010",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          21
+        ],
+        "payment_ids": [
+          21
+        ],
+        "picking_ids": [
+          21
+        ]
+      },
+      {
+        "id": 20,
+        "uuid": "7701e1ae-5c66-4b67-84b3-9d9ac019dd4a",
+        "pos_reference": "269-1-000009",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          20
+        ],
+        "payment_ids": [
+          20
+        ],
+        "picking_ids": [
+          20
+        ]
+      },
+      {
+        "id": 19,
+        "uuid": "0be31ee9-5543-4d4d-998d-eb5eb4e19ed7",
+        "pos_reference": "269-1-000008",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          19
+        ],
+        "payment_ids": [
+          19
+        ],
+        "picking_ids": [
+          19
+        ]
+      },
+      {
+        "id": 17,
+        "uuid": "f05b9817-0af6-4d95-8405-1b6a70f00b29",
+        "pos_reference": "269-1-000007",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          17
+        ],
+        "payment_ids": [
+          17
+        ],
+        "picking_ids": [
+          17
+        ]
+      },
+      {
+        "id": 16,
+        "uuid": "ba63375b-dccc-4399-abe2-0bb59d2245d0",
+        "pos_reference": "269-1-000006",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          16
+        ],
+        "payment_ids": [
+          16
+        ],
+        "picking_ids": [
+          16
+        ]
+      },
+      {
+        "id": 15,
+        "uuid": "c25bed23-ac02-4eec-83c5-c927e07c495e",
+        "pos_reference": "269-1-000005",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          15
+        ],
+        "payment_ids": [
+          15
+        ],
+        "picking_ids": [
+          15
+        ]
+      },
+      {
+        "id": 14,
+        "uuid": "3fe1220d-7c8e-41da-b820-1b015bf701f1",
+        "pos_reference": "269-1-000004",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          14
+        ],
+        "payment_ids": [
+          14
+        ],
+        "picking_ids": [
+          14
+        ]
+      },
+      {
+        "id": 13,
+        "uuid": "ca1f2952-239d-48af-9c87-1102ea69bf15",
+        "pos_reference": "269-1-000003",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          13
+        ],
+        "payment_ids": [
+          13
+        ],
+        "picking_ids": [
+          13
+        ]
+      },
+      {
+        "id": 12,
+        "uuid": "3df70808-9688-44dc-8f72-1a7035944822",
+        "pos_reference": "269-1-000002",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          12
+        ],
+        "payment_ids": [
+          12
+        ],
+        "picking_ids": [
+          12
+        ]
+      },
+      {
+        "id": 11,
+        "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+        "pos_reference": "269-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          11
+        ],
+        "payment_ids": [
+          11
+        ],
+        "picking_ids": [
+          11
+        ]
+      },
+      {
+        "id": 10,
+        "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+        "pos_reference": "268-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          10
+        ],
+        "payment_ids": [
+          10
+        ],
+        "picking_ids": [
+          10
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+        "pos_reference": "267-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          9
+        ],
+        "payment_ids": [
+          9
+        ],
+        "picking_ids": [
+          9
+        ]
+      },
+      {
+        "id": 8,
+        "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+        "pos_reference": "266-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          8
+        ],
+        "payment_ids": [
+          8
+        ],
+        "picking_ids": [
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+        "pos_reference": "261-1-000001",
+        "state": "paid",
+        "amount_total": 6000.0,
+        "lines": [
+          7
+        ],
+        "payment_ids": [
+          7
+        ],
+        "picking_ids": [
+          7
+        ]
+      }
+    ],
+    "receipts": [
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 10.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000008\n26/11/2026, 16.11\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Stok Terbatas - 3 Unit\n\nRp 10.000,00\nRp 10.000,00 / Unit\nTotal\nRp 10.000,00\nTunai Kasir 1\nRp 10.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: gn1it\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo\nKoneksi Hilang\n\nSampai koneksi dipulihkan kembali, Odoo POS akan beroperasi dengan fungsionalitas terbatas.\n\nMelanjutkan dengan fungsionalitas terbatas",
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 10.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000009\n26/11/2026, 16.11\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Stok Terbatas - 3 Unit\n\nRp 10.000,00\nRp 10.000,00 / Unit\nTotal\nRp 10.000,00\nTunai Kasir 1\nRp 10.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: 6lwmw\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo",
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 10.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000010\n26/11/2026, 16.11\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Stok Terbatas - 3 Unit\n\nRp 10.000,00\nRp 10.000,00 / Unit\nTotal\nRp 10.000,00\nTunai Kasir 1\nRp 10.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: kgw6r\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo",
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 10.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000011\n26/11/2026, 16.12\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Stok Terbatas - 3 Unit\n\nRp 10.000,00\nRp 10.000,00 / Unit\nTotal\nRp 10.000,00\nTunai Kasir 1\nRp 10.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: 6j7tc\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo",
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 10.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 269-1-000012\n26/11/2026, 16.12\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Stok Terbatas - 3 Unit\n\nRp 10.000,00\nRp 10.000,00 / Unit\nTotal\nRp 10.000,00\nTunai Kasir 1\nRp 10.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: g8qfn\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKasir 1 - KOPMA Padang Bulan\nDisajikan oleh Odoo",
+      "Daftar\nOrder\nPembayaran Berhasil\nRp 10.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 266-2-000001\n26/11/2026, 16.12\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n1\nProduk Uji Stok Terbatas - 3 Unit\n\nRp 10.000,00\nRp 10.000,00 / Unit\nTotal\nRp 10.000,00\nTunai Kasir 2\nRp 10.000,00\nButuh faktur?\nhttp://localhost:10019/pos/ticket\nKode: rlmbh\nKOPMA Padang Bulan | Uji POS-Inventory Odoo 19\nKOPMA — Kasir 2\nDisajikan oleh Odoo"
+    ],
+    "status": "OBSERVED",
+    "negative": true
+  },
+  {
+    "scenario": "E",
+    "initial": 20.0,
+    "final": 19.0,
+    "orders_before": [
+      {
+        "id": 18,
+        "uuid": "5e5e58e3-7dfc-4fa0-aa3b-f5e5c8ceb863",
+        "pos_reference": "266-2-000001",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          18
+        ],
+        "payment_ids": [
+          18
+        ],
+        "picking_ids": [
+          18
+        ]
+      },
+      {
+        "id": 23,
+        "uuid": "0c1cb524-19f8-469b-868a-3d0786c6023f",
+        "pos_reference": "269-1-000012",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          23
+        ],
+        "payment_ids": [
+          23
+        ],
+        "picking_ids": [
+          23
+        ]
+      },
+      {
+        "id": 22,
+        "uuid": "4837ccfe-3638-451e-bba0-d8ace9ac827b",
+        "pos_reference": "269-1-000011",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          22
+        ],
+        "payment_ids": [
+          22
+        ],
+        "picking_ids": [
+          22
+        ]
+      },
+      {
+        "id": 21,
+        "uuid": "04d90cec-c09f-42f0-84a3-1557f5826e46",
+        "pos_reference": "269-1-000010",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          21
+        ],
+        "payment_ids": [
+          21
+        ],
+        "picking_ids": [
+          21
+        ]
+      },
+      {
+        "id": 20,
+        "uuid": "7701e1ae-5c66-4b67-84b3-9d9ac019dd4a",
+        "pos_reference": "269-1-000009",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          20
+        ],
+        "payment_ids": [
+          20
+        ],
+        "picking_ids": [
+          20
+        ]
+      },
+      {
+        "id": 19,
+        "uuid": "0be31ee9-5543-4d4d-998d-eb5eb4e19ed7",
+        "pos_reference": "269-1-000008",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          19
+        ],
+        "payment_ids": [
+          19
+        ],
+        "picking_ids": [
+          19
+        ]
+      },
+      {
+        "id": 17,
+        "uuid": "f05b9817-0af6-4d95-8405-1b6a70f00b29",
+        "pos_reference": "269-1-000007",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          17
+        ],
+        "payment_ids": [
+          17
+        ],
+        "picking_ids": [
+          17
+        ]
+      },
+      {
+        "id": 16,
+        "uuid": "ba63375b-dccc-4399-abe2-0bb59d2245d0",
+        "pos_reference": "269-1-000006",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          16
+        ],
+        "payment_ids": [
+          16
+        ],
+        "picking_ids": [
+          16
+        ]
+      },
+      {
+        "id": 15,
+        "uuid": "c25bed23-ac02-4eec-83c5-c927e07c495e",
+        "pos_reference": "269-1-000005",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          15
+        ],
+        "payment_ids": [
+          15
+        ],
+        "picking_ids": [
+          15
+        ]
+      },
+      {
+        "id": 14,
+        "uuid": "3fe1220d-7c8e-41da-b820-1b015bf701f1",
+        "pos_reference": "269-1-000004",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          14
+        ],
+        "payment_ids": [
+          14
+        ],
+        "picking_ids": [
+          14
+        ]
+      },
+      {
+        "id": 13,
+        "uuid": "ca1f2952-239d-48af-9c87-1102ea69bf15",
+        "pos_reference": "269-1-000003",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          13
+        ],
+        "payment_ids": [
+          13
+        ],
+        "picking_ids": [
+          13
+        ]
+      },
+      {
+        "id": 12,
+        "uuid": "3df70808-9688-44dc-8f72-1a7035944822",
+        "pos_reference": "269-1-000002",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          12
+        ],
+        "payment_ids": [
+          12
+        ],
+        "picking_ids": [
+          12
+        ]
+      },
+      {
+        "id": 11,
+        "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+        "pos_reference": "269-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          11
+        ],
+        "payment_ids": [
+          11
+        ],
+        "picking_ids": [
+          11
+        ]
+      },
+      {
+        "id": 10,
+        "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+        "pos_reference": "268-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          10
+        ],
+        "payment_ids": [
+          10
+        ],
+        "picking_ids": [
+          10
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+        "pos_reference": "267-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          9
+        ],
+        "payment_ids": [
+          9
+        ],
+        "picking_ids": [
+          9
+        ]
+      },
+      {
+        "id": 8,
+        "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+        "pos_reference": "266-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          8
+        ],
+        "payment_ids": [
+          8
+        ],
+        "picking_ids": [
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+        "pos_reference": "261-1-000001",
+        "state": "paid",
+        "amount_total": 6000.0,
+        "lines": [
+          7
+        ],
+        "payment_ids": [
+          7
+        ],
+        "picking_ids": [
+          7
+        ]
+      }
+    ],
+    "after_first_reconnect": [
+      {
+        "id": 24,
+        "uuid": "9dd15a79-2d18-4fb6-a0c9-f9a10d5d4c86",
+        "pos_reference": "269-1-000013",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          24
+        ],
+        "payment_ids": [
+          24
+        ],
+        "picking_ids": [
+          24
+        ]
+      },
+      {
+        "id": 18,
+        "uuid": "5e5e58e3-7dfc-4fa0-aa3b-f5e5c8ceb863",
+        "pos_reference": "266-2-000001",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          18
+        ],
+        "payment_ids": [
+          18
+        ],
+        "picking_ids": [
+          18
+        ]
+      },
+      {
+        "id": 23,
+        "uuid": "0c1cb524-19f8-469b-868a-3d0786c6023f",
+        "pos_reference": "269-1-000012",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          23
+        ],
+        "payment_ids": [
+          23
+        ],
+        "picking_ids": [
+          23
+        ]
+      },
+      {
+        "id": 22,
+        "uuid": "4837ccfe-3638-451e-bba0-d8ace9ac827b",
+        "pos_reference": "269-1-000011",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          22
+        ],
+        "payment_ids": [
+          22
+        ],
+        "picking_ids": [
+          22
+        ]
+      },
+      {
+        "id": 21,
+        "uuid": "04d90cec-c09f-42f0-84a3-1557f5826e46",
+        "pos_reference": "269-1-000010",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          21
+        ],
+        "payment_ids": [
+          21
+        ],
+        "picking_ids": [
+          21
+        ]
+      },
+      {
+        "id": 20,
+        "uuid": "7701e1ae-5c66-4b67-84b3-9d9ac019dd4a",
+        "pos_reference": "269-1-000009",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          20
+        ],
+        "payment_ids": [
+          20
+        ],
+        "picking_ids": [
+          20
+        ]
+      },
+      {
+        "id": 19,
+        "uuid": "0be31ee9-5543-4d4d-998d-eb5eb4e19ed7",
+        "pos_reference": "269-1-000008",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          19
+        ],
+        "payment_ids": [
+          19
+        ],
+        "picking_ids": [
+          19
+        ]
+      },
+      {
+        "id": 17,
+        "uuid": "f05b9817-0af6-4d95-8405-1b6a70f00b29",
+        "pos_reference": "269-1-000007",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          17
+        ],
+        "payment_ids": [
+          17
+        ],
+        "picking_ids": [
+          17
+        ]
+      },
+      {
+        "id": 16,
+        "uuid": "ba63375b-dccc-4399-abe2-0bb59d2245d0",
+        "pos_reference": "269-1-000006",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          16
+        ],
+        "payment_ids": [
+          16
+        ],
+        "picking_ids": [
+          16
+        ]
+      },
+      {
+        "id": 15,
+        "uuid": "c25bed23-ac02-4eec-83c5-c927e07c495e",
+        "pos_reference": "269-1-000005",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          15
+        ],
+        "payment_ids": [
+          15
+        ],
+        "picking_ids": [
+          15
+        ]
+      },
+      {
+        "id": 14,
+        "uuid": "3fe1220d-7c8e-41da-b820-1b015bf701f1",
+        "pos_reference": "269-1-000004",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          14
+        ],
+        "payment_ids": [
+          14
+        ],
+        "picking_ids": [
+          14
+        ]
+      },
+      {
+        "id": 13,
+        "uuid": "ca1f2952-239d-48af-9c87-1102ea69bf15",
+        "pos_reference": "269-1-000003",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          13
+        ],
+        "payment_ids": [
+          13
+        ],
+        "picking_ids": [
+          13
+        ]
+      },
+      {
+        "id": 12,
+        "uuid": "3df70808-9688-44dc-8f72-1a7035944822",
+        "pos_reference": "269-1-000002",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          12
+        ],
+        "payment_ids": [
+          12
+        ],
+        "picking_ids": [
+          12
+        ]
+      },
+      {
+        "id": 11,
+        "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+        "pos_reference": "269-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          11
+        ],
+        "payment_ids": [
+          11
+        ],
+        "picking_ids": [
+          11
+        ]
+      },
+      {
+        "id": 10,
+        "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+        "pos_reference": "268-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          10
+        ],
+        "payment_ids": [
+          10
+        ],
+        "picking_ids": [
+          10
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+        "pos_reference": "267-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          9
+        ],
+        "payment_ids": [
+          9
+        ],
+        "picking_ids": [
+          9
+        ]
+      },
+      {
+        "id": 8,
+        "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+        "pos_reference": "266-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          8
+        ],
+        "payment_ids": [
+          8
+        ],
+        "picking_ids": [
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+        "pos_reference": "261-1-000001",
+        "state": "paid",
+        "amount_total": 6000.0,
+        "lines": [
+          7
+        ],
+        "payment_ids": [
+          7
+        ],
+        "picking_ids": [
+          7
+        ]
+      }
+    ],
+    "after_second_reconnect": [
+      {
+        "id": 24,
+        "uuid": "9dd15a79-2d18-4fb6-a0c9-f9a10d5d4c86",
+        "pos_reference": "269-1-000013",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          24
+        ],
+        "payment_ids": [
+          24
+        ],
+        "picking_ids": [
+          24
+        ]
+      },
+      {
+        "id": 18,
+        "uuid": "5e5e58e3-7dfc-4fa0-aa3b-f5e5c8ceb863",
+        "pos_reference": "266-2-000001",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          18
+        ],
+        "payment_ids": [
+          18
+        ],
+        "picking_ids": [
+          18
+        ]
+      },
+      {
+        "id": 23,
+        "uuid": "0c1cb524-19f8-469b-868a-3d0786c6023f",
+        "pos_reference": "269-1-000012",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          23
+        ],
+        "payment_ids": [
+          23
+        ],
+        "picking_ids": [
+          23
+        ]
+      },
+      {
+        "id": 22,
+        "uuid": "4837ccfe-3638-451e-bba0-d8ace9ac827b",
+        "pos_reference": "269-1-000011",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          22
+        ],
+        "payment_ids": [
+          22
+        ],
+        "picking_ids": [
+          22
+        ]
+      },
+      {
+        "id": 21,
+        "uuid": "04d90cec-c09f-42f0-84a3-1557f5826e46",
+        "pos_reference": "269-1-000010",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          21
+        ],
+        "payment_ids": [
+          21
+        ],
+        "picking_ids": [
+          21
+        ]
+      },
+      {
+        "id": 20,
+        "uuid": "7701e1ae-5c66-4b67-84b3-9d9ac019dd4a",
+        "pos_reference": "269-1-000009",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          20
+        ],
+        "payment_ids": [
+          20
+        ],
+        "picking_ids": [
+          20
+        ]
+      },
+      {
+        "id": 19,
+        "uuid": "0be31ee9-5543-4d4d-998d-eb5eb4e19ed7",
+        "pos_reference": "269-1-000008",
+        "state": "paid",
+        "amount_total": 10000.0,
+        "lines": [
+          19
+        ],
+        "payment_ids": [
+          19
+        ],
+        "picking_ids": [
+          19
+        ]
+      },
+      {
+        "id": 17,
+        "uuid": "f05b9817-0af6-4d95-8405-1b6a70f00b29",
+        "pos_reference": "269-1-000007",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          17
+        ],
+        "payment_ids": [
+          17
+        ],
+        "picking_ids": [
+          17
+        ]
+      },
+      {
+        "id": 16,
+        "uuid": "ba63375b-dccc-4399-abe2-0bb59d2245d0",
+        "pos_reference": "269-1-000006",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          16
+        ],
+        "payment_ids": [
+          16
+        ],
+        "picking_ids": [
+          16
+        ]
+      },
+      {
+        "id": 15,
+        "uuid": "c25bed23-ac02-4eec-83c5-c927e07c495e",
+        "pos_reference": "269-1-000005",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          15
+        ],
+        "payment_ids": [
+          15
+        ],
+        "picking_ids": [
+          15
+        ]
+      },
+      {
+        "id": 14,
+        "uuid": "3fe1220d-7c8e-41da-b820-1b015bf701f1",
+        "pos_reference": "269-1-000004",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          14
+        ],
+        "payment_ids": [
+          14
+        ],
+        "picking_ids": [
+          14
+        ]
+      },
+      {
+        "id": 13,
+        "uuid": "ca1f2952-239d-48af-9c87-1102ea69bf15",
+        "pos_reference": "269-1-000003",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          13
+        ],
+        "payment_ids": [
+          13
+        ],
+        "picking_ids": [
+          13
+        ]
+      },
+      {
+        "id": 12,
+        "uuid": "3df70808-9688-44dc-8f72-1a7035944822",
+        "pos_reference": "269-1-000002",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          12
+        ],
+        "payment_ids": [
+          12
+        ],
+        "picking_ids": [
+          12
+        ]
+      },
+      {
+        "id": 11,
+        "uuid": "0b6efa4d-7786-4809-9869-7aa47f8017f4",
+        "pos_reference": "269-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          11
+        ],
+        "payment_ids": [
+          11
+        ],
+        "picking_ids": [
+          11
+        ]
+      },
+      {
+        "id": 10,
+        "uuid": "c68ea50c-6f4e-499c-bb65-6cdaf0b1df4f",
+        "pos_reference": "268-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          10
+        ],
+        "payment_ids": [
+          10
+        ],
+        "picking_ids": [
+          10
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "19167917-e9e9-4a50-bad3-c135f32bf493",
+        "pos_reference": "267-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          9
+        ],
+        "payment_ids": [
+          9
+        ],
+        "picking_ids": [
+          9
+        ]
+      },
+      {
+        "id": 8,
+        "uuid": "a81ed82f-a476-49fb-bd48-0751f1655a58",
+        "pos_reference": "266-1-000001",
+        "state": "paid",
+        "amount_total": 2000.0,
+        "lines": [
+          8
+        ],
+        "payment_ids": [
+          8
+        ],
+        "picking_ids": [
+          8
+        ]
+      },
+      {
+        "id": 7,
+        "uuid": "03e8cf70-4d88-46e7-80c7-b467d09993ec",
+        "pos_reference": "261-1-000001",
+        "state": "paid",
+        "amount_total": 6000.0,
+        "lines": [
+          7
+        ],
+        "payment_ids": [
+          7
+        ],
+        "picking_ids": [
+          7
+        ]
+      }
+    ],
+    "status": "PASS"
+  }
+]

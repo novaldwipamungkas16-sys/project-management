@@ -1,0 +1,72 @@
+[
+  {
+    "id": "BB01",
+    "status": "PASS",
+    "actual": "http://localhost:10019/odoo/discuss"
+  },
+  {
+    "id": "BB02",
+    "status": "PASS",
+    "actual": "http://localhost:10019/odoo/discuss"
+  },
+  {
+    "id": "BB03",
+    "status": "PASS",
+    "actual": "http://localhost:10019/odoo/discuss"
+  },
+  {
+    "id": "BB04",
+    "status": "PASS",
+    "actual": "Skip to Content\nDatabase\nSelect \nEmail\nPassword\nReset Password\n\nWrong login/password\n\nLog in\n- or -\nUse a Passkey\nManage Databases Powered by Odoo"
+  },
+  {
+    "id": "BB05_RPC_CONFIG",
+    "status": "PASS",
+    "actual": "odoo.exceptions.AccessError"
+  },
+  {
+    "id": "BB07",
+    "status": "PASS",
+    "actual": "Pencarian Air Mineral"
+  },
+  {
+    "id": "BB08",
+    "status": "PARTIAL",
+    "actual": "Daftar\nOrder\n10001\nPelanggan\nCatatan\nAlat tulis\nAlat Tulis\nKebutuhan sehari-hari\nMakanan\nMakanan instan\nMakanan ringan\nMinuman\nProduk kebersihan\nSkenario Konflik Stok\nAir Mineral 600 ml\nCari lebih banyak"
+  },
+  {
+    "id": "BB11_BB12",
+    "status": "PASS",
+    "actual": "Daftar\nOrder\n10001\n2\nAir Mineral 600 ml\n\nRp 6.000,00\nTotal\nRp 6.000,00\nPelanggan\nCatatan\n1\n2\n3\nJml\n4\n5\n6\n%\n7\n8\n9\nHarga\n+/-\n0\n,\n⌫\nPembayaran\nAlat tulis\nAlat Tulis\nKebutuhan sehari-hari\nMakanan\nMakanan instan\nMakanan ringan\nMinuman\nProduk kebersihan\nSkenario Konflik Stok\nAir Mineral 600 ml\n2\nCari lebih banyak"
+  },
+  {
+    "id": "BB14",
+    "status": "FAIL",
+    "actual": "Daftar\nOrder\n10001\nTunai Kasir 1\nPelanggan\nFaktur\n1\n2\n3\n+10\n4\n5\n6\n+20\n7\n8\n9\n+50\n+/-\n0\n,\n⌫\nKembali\nValidasi\nRp6.000,00\nTunai Kasir 1\nRp6.000,00\nKembalian\nRp0,00"
+  },
+  {
+    "id": "ADDON_POS_REGRESSION",
+    "status": "PASS",
+    "actual": "Daftar\nOrder\nPembayaran Berhasil\nRp 6.000,00\nEdit Pembayaran\nCetak Resi Lengkap\nBuat Pesanan Baru\nTiket 2610-1-000001\n26/11/2026, 16.18\nSIMULASI AKADEMIK - BUKAN TRANSAKSI RIIL\nDilayani oleh: Kasir\n2\nAir Mineral 600 ml\n\nRp 6.000,00\nRp 3.000,00 / Unit\nTotal\nRp 6.000,00\nTunai Kasir 1\nRp 10.000,00\nKemb"
+  },
+  {
+    "id": "03_users.png",
+    "actual": "Percakapan\nDiskusi\nSaluran\nKonfigurasi\n2\nKOPMA Padang Bulan - Simulasi Penelitian\nPesan-pesan dibintangi\nSaluran\nAdministrators\ngeneral\nPesan langsung\nOdooBot\nTidak ada percakapan yang dipilih.",
+    "url": "http://localhost:10019/odoo/discuss"
+  },
+  {
+    "id": "05_products.png",
+    "actual": "Percakapan\nDiskusi\nSaluran\nKonfigurasi\n2\nKOPMA Padang Bulan - Simulasi Penelitian\nPesan-pesan dibintangi\nSaluran\nAdministrators\ngeneral\nPesan langsung\nOdooBot\nTidak ada percakapan yang dipilih.",
+    "url": "http://localhost:10019/odoo/discuss"
+  },
+  {
+    "id": "15_inventory.png",
+    "actual": "Persediaan\nOverview\nOperasi\nProduk\nLaporan\nKonfigurasi\n2\nKOPMA Padang Bulan - Simulasi Penelitian\nGambaran Umum Inventaris\n1-3 / 3\nPenerimaan\nTerbuka\nOrder Pengiriman\nTerbuka\nPoS Orders\nTerbuka",
+    "url": "http://localhost:10019/odoo/inventory"
+  },
+  {
+    "id": "14_orders.png",
+    "actual": "Percakapan\nDiskusi\nSaluran\nKonfigurasi\n2\nKOPMA Padang Bulan - Simulasi Penelitian\nPesan-pesan dibintangi\nSaluran\nAdministrators\ngeneral\nPesan langsung\nOdooBot\nTidak ada percakapan yang dipilih.",
+    "url": "http://localhost:10019/odoo/discuss"
+  }
+]

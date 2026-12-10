@@ -1,0 +1,548 @@
+[
+  {
+    "model": "res.users",
+    "field": "partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "res.users",
+    "field": "activity_user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "res.users",
+    "field": "parent_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "res.users",
+    "field": "user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "res.users",
+    "field": "same_vat_partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "res.users",
+    "field": "same_company_registry_partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "res.users",
+    "field": "main_user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "res.users",
+    "field": "commercial_partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "res.users",
+    "field": "self",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "res.users",
+    "field": "property_stock_customer",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "res.users",
+    "field": "property_stock_supplier",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "res.partner",
+    "field": "activity_user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "res.partner",
+    "field": "parent_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "res.partner",
+    "field": "user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "res.partner",
+    "field": "same_vat_partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "res.partner",
+    "field": "same_company_registry_partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "res.partner",
+    "field": "main_user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "res.partner",
+    "field": "commercial_partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "res.partner",
+    "field": "self",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "res.partner",
+    "field": "property_stock_customer",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "res.partner",
+    "field": "property_stock_supplier",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "product.template",
+    "field": "activity_user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "product.template",
+    "field": "product_variant_id",
+    "type": "many2one",
+    "relation": "product.product"
+  },
+  {
+    "model": "product.template",
+    "field": "responsible_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "product.template",
+    "field": "property_stock_production",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "product.template",
+    "field": "property_stock_inventory",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "product.template",
+    "field": "location_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "product.product",
+    "field": "activity_user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "product.product",
+    "field": "product_tmpl_id",
+    "type": "many2one",
+    "relation": "product.template"
+  },
+  {
+    "model": "product.product",
+    "field": "product_variant_id",
+    "type": "many2one",
+    "relation": "product.product"
+  },
+  {
+    "model": "product.product",
+    "field": "responsible_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "product.product",
+    "field": "property_stock_production",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "product.product",
+    "field": "property_stock_inventory",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "product.product",
+    "field": "location_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "pos.config",
+    "field": "current_session_id",
+    "type": "many2one",
+    "relation": "pos.session"
+  },
+  {
+    "model": "pos.config",
+    "field": "tip_product_id",
+    "type": "many2one",
+    "relation": "product.product"
+  },
+  {
+    "model": "pos.config",
+    "field": "current_user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "pos.session",
+    "field": "activity_user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "pos.session",
+    "field": "config_id",
+    "type": "many2one",
+    "relation": "pos.config"
+  },
+  {
+    "model": "pos.session",
+    "field": "user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "pos.order",
+    "field": "user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "pos.order",
+    "field": "partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "pos.order",
+    "field": "session_id",
+    "type": "many2one",
+    "relation": "pos.session"
+  },
+  {
+    "model": "pos.order",
+    "field": "config_id",
+    "type": "many2one",
+    "relation": "pos.config"
+  },
+  {
+    "model": "pos.order",
+    "field": "refunded_order_id",
+    "type": "many2one",
+    "relation": "pos.order"
+  },
+  {
+    "model": "pos.order.line",
+    "field": "product_id",
+    "type": "many2one",
+    "relation": "product.product"
+  },
+  {
+    "model": "pos.order.line",
+    "field": "order_id",
+    "type": "many2one",
+    "relation": "pos.order"
+  },
+  {
+    "model": "pos.order.line",
+    "field": "refunded_orderline_id",
+    "type": "many2one",
+    "relation": "pos.order.line"
+  },
+  {
+    "model": "pos.order.line",
+    "field": "combo_parent_id",
+    "type": "many2one",
+    "relation": "pos.order.line"
+  },
+  {
+    "model": "pos.payment",
+    "field": "pos_order_id",
+    "type": "many2one",
+    "relation": "pos.order"
+  },
+  {
+    "model": "pos.payment",
+    "field": "partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "pos.payment",
+    "field": "session_id",
+    "type": "many2one",
+    "relation": "pos.session"
+  },
+  {
+    "model": "pos.payment",
+    "field": "user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "stock.quant",
+    "field": "product_id",
+    "type": "many2one",
+    "relation": "product.product"
+  },
+  {
+    "model": "stock.quant",
+    "field": "product_tmpl_id",
+    "type": "many2one",
+    "relation": "product.template"
+  },
+  {
+    "model": "stock.quant",
+    "field": "location_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "stock.quant",
+    "field": "owner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "stock.quant",
+    "field": "user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "stock.move",
+    "field": "product_id",
+    "type": "many2one",
+    "relation": "product.product"
+  },
+  {
+    "model": "stock.move",
+    "field": "product_tmpl_id",
+    "type": "many2one",
+    "relation": "product.template"
+  },
+  {
+    "model": "stock.move",
+    "field": "location_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "stock.move",
+    "field": "location_dest_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "stock.move",
+    "field": "location_final_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "stock.move",
+    "field": "partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "stock.move",
+    "field": "picking_id",
+    "type": "many2one",
+    "relation": "stock.picking"
+  },
+  {
+    "model": "stock.move",
+    "field": "origin_returned_move_id",
+    "type": "many2one",
+    "relation": "stock.move"
+  },
+  {
+    "model": "stock.move",
+    "field": "restrict_partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "stock.move.line",
+    "field": "picking_id",
+    "type": "many2one",
+    "relation": "stock.picking"
+  },
+  {
+    "model": "stock.move.line",
+    "field": "move_id",
+    "type": "many2one",
+    "relation": "stock.move"
+  },
+  {
+    "model": "stock.move.line",
+    "field": "product_id",
+    "type": "many2one",
+    "relation": "product.product"
+  },
+  {
+    "model": "stock.move.line",
+    "field": "owner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "stock.move.line",
+    "field": "location_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "stock.move.line",
+    "field": "location_dest_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "stock.move.line",
+    "field": "picking_partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "stock.move.line",
+    "field": "move_partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "stock.move.line",
+    "field": "quant_id",
+    "type": "many2one",
+    "relation": "stock.quant"
+  },
+  {
+    "model": "stock.move.line",
+    "field": "picking_location_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "stock.move.line",
+    "field": "picking_location_dest_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "stock.picking",
+    "field": "activity_user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "stock.picking",
+    "field": "backorder_id",
+    "type": "many2one",
+    "relation": "stock.picking"
+  },
+  {
+    "model": "stock.picking",
+    "field": "return_id",
+    "type": "many2one",
+    "relation": "stock.picking"
+  },
+  {
+    "model": "stock.picking",
+    "field": "location_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "stock.picking",
+    "field": "location_dest_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  },
+  {
+    "model": "stock.picking",
+    "field": "warehouse_address_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "stock.picking",
+    "field": "partner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "stock.picking",
+    "field": "user_id",
+    "type": "many2one",
+    "relation": "res.users"
+  },
+  {
+    "model": "stock.picking",
+    "field": "owner_id",
+    "type": "many2one",
+    "relation": "res.partner"
+  },
+  {
+    "model": "stock.picking",
+    "field": "product_id",
+    "type": "many2one",
+    "relation": "product.product"
+  },
+  {
+    "model": "stock.picking",
+    "field": "pos_session_id",
+    "type": "many2one",
+    "relation": "pos.session"
+  },
+  {
+    "model": "stock.picking",
+    "field": "pos_order_id",
+    "type": "many2one",
+    "relation": "pos.order"
+  },
+  {
+    "model": "stock.location",
+    "field": "location_id",
+    "type": "many2one",
+    "relation": "stock.location"
+  }
+]
